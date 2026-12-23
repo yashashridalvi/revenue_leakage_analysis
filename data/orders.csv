@@ -1,0 +1,2001 @@
+order_id,order_date,customer_id,payment_method,shipping_zone,order_status,shipping_cost
+100001,2025-10-08,840,UPI,Zone 4,Delivered,119.87
+100002,2024-11-24,253,COD,Zone 2,Delivered,96.66
+100003,2025-07-21,468,Net Banking,Zone 3,Delivered,112.08
+100004,2024-08-26,740,UPI,Zone 2,Delivered,61.42
+100005,2024-11-02,1110,Credit Card,Zone 2,Cancelled,88.47
+100006,2024-02-09,748,Credit Card,Zone 4,Delivered,78.58
+100007,2024-04-23,425,Credit Card,Zone 1,Delivered,42.68
+100008,2025-01-22,323,Debit Card,Zone 5,Delivered,79.74
+100009,2025-06-05,735,Credit Card,Zone 5,Delivered,125.51
+100010,2025-03-11,19,Credit Card,Zone 2,Delivered,92.21
+100011,2025-02-10,809,UPI,Zone 2,Delivered,44.54
+100012,2024-06-15,53,Debit Card,Zone 2,Delivered,56.82
+100013,2024-02-28,569,Credit Card,Zone 3,Cancelled,74.94
+100014,2025-03-26,641,UPI,Zone 3,Delivered,108.46
+100015,2025-07-30,206,UPI,Zone 4,Processing,79.68
+100016,2024-07-31,92,Credit Card,Zone 2,Delivered,48.71
+100017,2024-09-21,725,Debit Card,Zone 5,Delivered,124.47
+100018,2024-07-06,630,Net Banking,Zone 1,Delivered,55.51
+100019,2025-03-07,603,UPI,Zone 2,Delivered,101.21
+100020,2025-08-04,446,UPI,Zone 4,Delivered,60.9
+100021,2024-01-07,103,Credit Card,Zone 4,Delivered,135.55
+100022,2024-06-20,874,COD,Zone 2,Delivered,83.68
+100023,2024-10-29,195,UPI,Zone 4,Delivered,95.8
+100024,2024-01-15,454,Credit Card,Zone 5,Delivered,109.8
+100025,2024-05-26,502,Debit Card,Zone 3,Delivered,69.78
+100026,2025-05-28,600,UPI,Zone 4,Delivered,63.21
+100027,2024-09-28,351,UPI,Zone 1,Delivered,43.26
+100028,2025-07-20,1111,UPI,Zone 1,Delivered,35.07
+100029,2025-01-17,65,Debit Card,Zone 4,Delivered,101.31
+100030,2024-06-26,937,Credit Card,Zone 1,Delivered,53.45
+100031,2024-11-04,126,UPI,Zone 4,Delivered,121.99
+100032,2024-09-01,1153,UPI,Zone 5,Delivered,97.9
+100033,2024-06-20,1091,UPI,Zone 3,Delivered,103.52
+100034,2024-11-22,579,Credit Card,Zone 1,Delivered,49.28
+100035,2025-05-16,496,Credit Card,Zone 3,Delivered,98.42
+100036,2024-07-14,146,UPI,Zone 4,Delivered,79.82
+100037,2024-11-13,805,Credit Card,Zone 2,Delivered,46.91
+100038,2024-03-20,99,COD,Zone 2,Delivered,51.58
+100039,2025-01-04,945,Credit Card,Zone 2,Delivered,62.29
+100040,2024-04-28,617,UPI,Zone 1,Delivered,72.97
+100041,2024-06-14,19,UPI,Zone 1,Delivered,42.81
+100042,2024-04-05,793,UPI,Zone 2,Delivered,81.64
+100043,2025-01-01,59,UPI,Zone 4,Delivered,72.04
+100044,2024-10-20,67,UPI,Zone 1,Delivered,66.99
+100045,2024-12-29,1118,Debit Card,Zone 4,Delivered,76.31
+100046,2024-08-19,671,COD,Zone 3,Delivered,102.25
+100047,2024-01-24,516,COD,Zone 2,Delivered,97.99
+100048,2024-02-15,549,UPI,Zone 5,Delivered,95.15
+100049,2024-10-19,524,COD,Zone 5,Delivered,130.1
+100050,2025-10-06,554,COD,Zone 1,Delivered,38.05
+100051,2024-01-24,264,UPI,Zone 2,Delivered,92.33
+100052,2025-09-09,377,UPI,Zone 3,Delivered,90.29
+100053,2025-09-15,569,UPI,Zone 1,Delivered,54.45
+100054,2024-03-22,911,COD,Zone 1,Delivered,68.65
+100055,2024-03-10,713,Debit Card,Zone 1,Delivered,82.28
+100056,2025-05-08,293,COD,Zone 2,Delivered,81.91
+100057,2024-04-21,76,Debit Card,Zone 1,Delivered,68.97
+100058,2025-05-20,419,UPI,Zone 1,Processing,65.58
+100059,2025-12-05,115,COD,Zone 3,Delivered,95.92
+100060,2025-01-24,751,Credit Card,Zone 1,Delivered,63.08
+100061,2024-01-30,272,UPI,Zone 4,Delivered,108.46
+100062,2024-01-02,105,UPI,Zone 1,Cancelled,36.43
+100063,2025-04-10,981,Debit Card,Zone 2,Delivered,92.85
+100064,2024-05-21,413,Debit Card,Zone 3,Delivered,99.72
+100065,2025-12-27,678,UPI,Zone 2,Delivered,57.83
+100066,2024-05-09,417,Debit Card,Zone 5,Delivered,67.36
+100067,2025-05-24,683,Debit Card,Zone 4,Delivered,113.8
+100068,2025-09-17,1111,Credit Card,Zone 5,Delivered,72.45
+100069,2025-08-18,944,Credit Card,Zone 1,Processing,68.65
+100070,2024-08-07,7,UPI,Zone 3,Delivered,75.19
+100071,2024-07-25,1006,Credit Card,Zone 3,Delivered,67.53
+100072,2024-06-09,33,UPI,Zone 4,Delivered,136.0
+100073,2024-08-04,305,COD,Zone 4,Delivered,61.1
+100074,2025-12-20,1060,Credit Card,Zone 4,Delivered,131.28
+100075,2024-02-12,390,Credit Card,Zone 2,Delivered,47.33
+100076,2025-09-06,1164,Debit Card,Zone 2,Delivered,85.67
+100077,2025-01-08,559,COD,Zone 3,Delivered,100.47
+100078,2024-12-17,393,COD,Zone 2,Delivered,67.39
+100079,2024-01-20,466,Credit Card,Zone 4,Delivered,64.44
+100080,2025-11-26,941,UPI,Zone 1,Delivered,69.05
+100081,2024-05-14,792,Debit Card,Zone 5,Delivered,101.29
+100082,2025-06-15,103,COD,Zone 4,Delivered,123.14
+100083,2024-10-06,183,COD,Zone 2,Delivered,80.1
+100084,2024-12-09,98,UPI,Zone 3,Delivered,58.54
+100085,2024-02-11,301,COD,Zone 2,Delivered,49.82
+100086,2024-09-07,744,Debit Card,Zone 1,Delivered,62.53
+100087,2024-06-21,1081,Credit Card,Zone 3,Delivered,75.07
+100088,2024-06-18,1162,Credit Card,Zone 4,Delivered,86.03
+100089,2024-01-24,519,Credit Card,Zone 2,Delivered,69.73
+100090,2025-09-09,782,Net Banking,Zone 1,Delivered,57.53
+100091,2025-03-02,761,COD,Zone 3,Delivered,77.55
+100092,2025-05-28,287,UPI,Zone 5,Delivered,118.13
+100093,2025-12-29,344,UPI,Zone 1,Delivered,59.45
+100094,2024-10-06,917,Credit Card,Zone 2,Delivered,90.8
+100095,2024-04-05,243,Debit Card,Zone 3,Delivered,67.38
+100096,2025-07-31,286,UPI,Zone 3,Processing,59.29
+100097,2024-01-13,979,Net Banking,Zone 1,Delivered,73.44
+100098,2024-07-19,203,Credit Card,Zone 1,Delivered,54.29
+100099,2025-07-17,635,COD,Zone 1,Delivered,77.06
+100100,2024-07-06,1194,UPI,Zone 4,Delivered,69.06
+100101,2025-07-27,820,COD,Zone 5,Delivered,112.23
+100102,2024-03-13,269,UPI,Zone 2,Delivered,44.06
+100103,2025-08-20,1088,COD,Zone 4,Delivered,119.83
+100104,2024-06-28,1093,UPI,Zone 1,Delivered,38.63
+100105,2025-02-01,1172,Credit Card,Zone 3,Delivered,97.31
+100106,2024-02-18,196,Net Banking,Zone 5,Delivered,116.68
+100107,2024-09-21,145,COD,Zone 1,Delivered,38.53
+100108,2024-04-24,790,UPI,Zone 1,Delivered,60.16
+100109,2025-04-16,665,UPI,Zone 4,Delivered,105.33
+100110,2024-02-22,913,UPI,Zone 1,Delivered,73.37
+100111,2024-08-29,234,Credit Card,Zone 1,Delivered,81.27
+100112,2025-09-01,37,UPI,Zone 1,Delivered,49.42
+100113,2025-12-03,1107,COD,Zone 1,Delivered,47.22
+100114,2024-12-05,661,COD,Zone 3,Delivered,91.92
+100115,2025-04-17,366,UPI,Zone 2,Delivered,50.56
+100116,2025-08-23,814,UPI,Zone 3,Delivered,100.1
+100117,2025-06-15,857,Debit Card,Zone 4,Delivered,121.99
+100118,2024-04-07,601,Net Banking,Zone 2,Delivered,50.74
+100119,2024-08-21,1110,Net Banking,Zone 1,Delivered,68.14
+100120,2024-05-25,431,UPI,Zone 1,Delivered,76.43
+100121,2024-10-13,954,Net Banking,Zone 1,Delivered,82.4
+100122,2025-01-18,780,Credit Card,Zone 4,Delivered,60.04
+100123,2024-02-20,173,UPI,Zone 1,Processing,44.66
+100124,2024-12-09,71,Credit Card,Zone 1,Delivered,72.05
+100125,2024-02-15,854,Net Banking,Zone 4,Delivered,112.99
+100126,2024-02-06,53,UPI,Zone 1,Delivered,54.89
+100127,2024-02-22,459,COD,Zone 2,Delivered,76.89
+100128,2025-05-23,957,UPI,Zone 1,Delivered,44.75
+100129,2025-08-19,496,UPI,Zone 2,Delivered,80.65
+100130,2024-01-26,627,Debit Card,Zone 2,Delivered,69.25
+100131,2025-04-16,569,COD,Zone 4,Delivered,95.53
+100132,2024-11-17,1174,UPI,Zone 1,Delivered,60.99
+100133,2025-04-22,909,UPI,Zone 1,Delivered,57.31
+100134,2024-05-11,346,Credit Card,Zone 4,Delivered,131.4
+100135,2024-11-10,962,UPI,Zone 2,Delivered,100.8
+100136,2024-07-07,181,Debit Card,Zone 2,Delivered,47.96
+100137,2024-03-09,453,COD,Zone 1,Delivered,47.88
+100138,2025-09-03,28,Debit Card,Zone 3,Delivered,73.4
+100139,2025-10-23,1022,Credit Card,Zone 5,Processing,102.0
+100140,2024-01-21,656,Credit Card,Zone 2,Delivered,82.58
+100141,2025-09-15,14,Credit Card,Zone 5,Delivered,91.27
+100142,2025-12-09,884,Credit Card,Zone 2,Delivered,88.93
+100143,2025-10-20,548,UPI,Zone 2,Delivered,100.88
+100144,2024-12-31,1176,Debit Card,Zone 1,Delivered,75.57
+100145,2024-09-13,949,UPI,Zone 2,Delivered,60.06
+100146,2024-05-17,597,UPI,Zone 1,Delivered,43.66
+100147,2025-07-24,147,Net Banking,Zone 4,Delivered,95.21
+100148,2024-03-02,1006,Credit Card,Zone 1,Delivered,76.74
+100149,2024-07-24,182,UPI,Zone 3,Delivered,80.7
+100150,2025-06-30,790,COD,Zone 3,Delivered,56.59
+100151,2024-06-19,847,UPI,Zone 2,Delivered,95.24
+100152,2025-10-28,180,Credit Card,Zone 3,Delivered,90.81
+100153,2024-03-23,236,COD,Zone 2,Delivered,62.58
+100154,2024-11-26,754,Credit Card,Zone 2,Delivered,94.34
+100155,2025-09-29,285,Credit Card,Zone 5,Delivered,105.85
+100156,2025-07-15,28,Credit Card,Zone 2,Delivered,51.1
+100157,2024-10-04,899,Credit Card,Zone 4,Delivered,118.54
+100158,2025-02-25,331,UPI,Zone 1,Delivered,55.47
+100159,2025-04-25,548,COD,Zone 1,Delivered,80.23
+100160,2025-04-17,1179,Credit Card,Zone 2,Delivered,45.95
+100161,2025-03-11,1139,Net Banking,Zone 1,Processing,79.9
+100162,2024-02-20,339,Net Banking,Zone 4,Delivered,89.53
+100163,2024-02-10,1029,Debit Card,Zone 3,Cancelled,59.1
+100164,2025-10-03,1031,Credit Card,Zone 1,Delivered,42.91
+100165,2025-09-02,1064,COD,Zone 3,Delivered,52.85
+100166,2025-05-31,499,Credit Card,Zone 5,Delivered,126.65
+100167,2024-06-02,850,COD,Zone 1,Delivered,58.57
+100168,2024-01-14,1095,UPI,Zone 5,Delivered,140.21
+100169,2024-12-13,833,Credit Card,Zone 2,Delivered,73.54
+100170,2024-11-25,599,UPI,Zone 5,Delivered,147.88
+100171,2025-09-07,426,Debit Card,Zone 1,Delivered,54.22
+100172,2024-01-26,1142,UPI,Zone 3,Delivered,90.67
+100173,2025-09-17,625,COD,Zone 4,Delivered,87.66
+100174,2024-01-12,674,Credit Card,Zone 2,Delivered,84.96
+100175,2024-11-28,833,UPI,Zone 3,Delivered,84.17
+100176,2025-01-16,266,Net Banking,Zone 1,Delivered,46.41
+100177,2025-04-25,346,Credit Card,Zone 1,Delivered,76.11
+100178,2024-08-15,204,COD,Zone 2,Delivered,64.84
+100179,2024-05-08,492,COD,Zone 1,Delivered,47.07
+100180,2025-05-19,124,Credit Card,Zone 5,Delivered,132.23
+100181,2024-12-24,161,UPI,Zone 2,Delivered,54.34
+100182,2024-10-21,1045,Credit Card,Zone 2,Delivered,65.52
+100183,2025-02-01,1110,UPI,Zone 2,Cancelled,100.82
+100184,2025-02-07,1116,Debit Card,Zone 4,Delivered,71.15
+100185,2024-08-14,193,UPI,Zone 4,Delivered,139.92
+100186,2024-05-03,542,Debit Card,Zone 5,Delivered,103.95
+100187,2024-04-29,311,Debit Card,Zone 2,Delivered,61.64
+100188,2024-08-05,246,UPI,Zone 2,Delivered,96.81
+100189,2025-09-21,822,Credit Card,Zone 2,Delivered,88.04
+100190,2025-01-31,365,Net Banking,Zone 5,Delivered,69.19
+100191,2025-02-07,640,COD,Zone 3,Delivered,65.21
+100192,2025-09-05,910,UPI,Zone 2,Processing,44.58
+100193,2025-05-30,44,UPI,Zone 1,Delivered,41.38
+100194,2025-02-02,1165,Credit Card,Zone 2,Delivered,93.86
+100195,2025-08-24,754,Debit Card,Zone 1,Delivered,82.94
+100196,2024-05-09,292,UPI,Zone 1,Delivered,83.4
+100197,2024-02-28,880,UPI,Zone 1,Delivered,76.67
+100198,2025-07-04,999,Debit Card,Zone 3,Processing,103.72
+100199,2024-12-13,204,UPI,Zone 3,Delivered,50.99
+100200,2025-11-13,317,UPI,Zone 2,Delivered,91.42
+100201,2025-09-07,765,UPI,Zone 3,Delivered,116.14
+100202,2024-07-12,943,UPI,Zone 4,Delivered,92.25
+100203,2024-07-27,479,COD,Zone 2,Delivered,90.71
+100204,2024-11-24,1083,Credit Card,Zone 2,Delivered,45.47
+100205,2024-07-30,237,UPI,Zone 1,Delivered,49.85
+100206,2024-07-03,490,UPI,Zone 4,Processing,102.65
+100207,2025-03-13,957,Debit Card,Zone 4,Delivered,87.04
+100208,2024-02-25,780,UPI,Zone 1,Delivered,41.28
+100209,2024-12-03,207,Debit Card,Zone 1,Delivered,69.27
+100210,2024-08-18,439,Credit Card,Zone 2,Processing,88.41
+100211,2025-02-13,955,UPI,Zone 3,Delivered,117.38
+100212,2024-05-29,859,UPI,Zone 1,Delivered,64.42
+100213,2025-08-14,441,Credit Card,Zone 1,Delivered,64.11
+100214,2024-06-17,143,UPI,Zone 3,Delivered,68.68
+100215,2024-03-22,961,Debit Card,Zone 1,Delivered,50.27
+100216,2025-04-30,529,UPI,Zone 3,Delivered,101.13
+100217,2024-02-24,19,UPI,Zone 3,Delivered,72.63
+100218,2025-04-12,1074,UPI,Zone 2,Delivered,66.23
+100219,2025-01-28,519,Credit Card,Zone 2,Delivered,83.69
+100220,2025-12-10,705,UPI,Zone 1,Delivered,81.96
+100221,2025-05-20,207,COD,Zone 4,Delivered,114.81
+100222,2025-11-09,1179,Credit Card,Zone 3,Delivered,90.71
+100223,2024-03-16,474,UPI,Zone 1,Delivered,59.93
+100224,2025-12-16,1185,UPI,Zone 3,Delivered,107.32
+100225,2024-12-15,1094,UPI,Zone 1,Cancelled,56.47
+100226,2025-05-31,943,Credit Card,Zone 1,Processing,75.3
+100227,2024-01-13,900,UPI,Zone 3,Cancelled,65.53
+100228,2024-07-11,131,UPI,Zone 5,Delivered,70.63
+100229,2024-05-15,1125,COD,Zone 5,Delivered,89.91
+100230,2024-05-31,599,UPI,Zone 3,Delivered,64.62
+100231,2025-06-22,866,COD,Zone 1,Delivered,44.95
+100232,2024-02-15,1086,Debit Card,Zone 1,Delivered,36.42
+100233,2025-03-24,401,Credit Card,Zone 3,Delivered,95.47
+100234,2024-06-03,887,UPI,Zone 3,Cancelled,98.28
+100235,2024-01-26,747,UPI,Zone 2,Delivered,46.6
+100236,2025-09-11,77,Credit Card,Zone 3,Delivered,114.06
+100237,2024-02-05,159,Debit Card,Zone 3,Delivered,51.93
+100238,2024-04-08,1145,UPI,Zone 2,Delivered,100.62
+100239,2025-01-14,935,COD,Zone 3,Delivered,121.27
+100240,2025-11-09,1011,Debit Card,Zone 3,Delivered,68.93
+100241,2024-09-03,788,COD,Zone 2,Delivered,42.89
+100242,2024-02-11,855,Credit Card,Zone 3,Delivered,54.14
+100243,2024-06-17,695,COD,Zone 1,Delivered,57.28
+100244,2024-08-26,1012,UPI,Zone 1,Delivered,62.26
+100245,2025-04-07,27,UPI,Zone 3,Delivered,61.46
+100246,2024-01-12,701,UPI,Zone 2,Delivered,61.71
+100247,2024-07-14,1044,COD,Zone 3,Processing,101.87
+100248,2025-07-29,998,COD,Zone 1,Delivered,72.27
+100249,2025-04-03,1101,Net Banking,Zone 2,Delivered,83.73
+100250,2024-08-07,121,Credit Card,Zone 2,Delivered,100.0
+100251,2025-04-22,934,Credit Card,Zone 1,Delivered,47.25
+100252,2025-12-20,373,UPI,Zone 2,Delivered,56.91
+100253,2024-03-31,868,Credit Card,Zone 3,Delivered,52.45
+100254,2025-09-09,839,Debit Card,Zone 1,Delivered,51.03
+100255,2024-11-04,250,UPI,Zone 2,Delivered,71.11
+100256,2025-01-28,1105,UPI,Zone 1,Delivered,53.75
+100257,2025-03-24,447,Credit Card,Zone 4,Delivered,72.58
+100258,2024-10-30,824,UPI,Zone 1,Delivered,54.95
+100259,2024-09-05,640,Debit Card,Zone 1,Delivered,72.07
+100260,2025-01-22,1173,Credit Card,Zone 1,Delivered,59.74
+100261,2024-01-06,369,Net Banking,Zone 3,Delivered,71.85
+100262,2025-11-13,242,COD,Zone 3,Cancelled,92.91
+100263,2024-12-03,587,COD,Zone 4,Delivered,89.11
+100264,2025-12-22,968,Credit Card,Zone 1,Delivered,74.41
+100265,2025-06-25,206,UPI,Zone 2,Delivered,50.23
+100266,2024-11-07,431,COD,Zone 2,Delivered,53.01
+100267,2024-05-30,673,UPI,Zone 1,Delivered,47.72
+100268,2024-03-07,363,Credit Card,Zone 2,Delivered,100.84
+100269,2025-05-16,568,UPI,Zone 3,Delivered,70.68
+100270,2025-06-24,299,COD,Zone 1,Cancelled,42.74
+100271,2025-08-01,1151,Debit Card,Zone 3,Processing,51.21
+100272,2025-01-11,246,UPI,Zone 1,Delivered,53.21
+100273,2025-03-18,156,UPI,Zone 4,Delivered,140.6
+100274,2025-01-25,902,Credit Card,Zone 5,Delivered,70.43
+100275,2024-04-24,288,Credit Card,Zone 4,Delivered,91.52
+100276,2024-01-03,106,Debit Card,Zone 1,Delivered,65.64
+100277,2025-07-13,241,Credit Card,Zone 3,Delivered,115.22
+100278,2024-06-15,382,Credit Card,Zone 2,Delivered,50.03
+100279,2024-07-29,445,UPI,Zone 4,Delivered,58.21
+100280,2025-01-17,75,Credit Card,Zone 3,Cancelled,83.75
+100281,2025-07-06,515,Credit Card,Zone 5,Delivered,105.8
+100282,2025-01-18,1148,Credit Card,Zone 4,Delivered,73.21
+100283,2025-11-26,74,Debit Card,Zone 5,Delivered,72.61
+100284,2024-04-28,1065,COD,Zone 3,Delivered,56.36
+100285,2025-07-04,244,COD,Zone 2,Delivered,46.15
+100286,2024-12-23,789,Debit Card,Zone 5,Delivered,153.6
+100287,2025-04-21,307,COD,Zone 2,Delivered,72.73
+100288,2024-04-10,416,Debit Card,Zone 2,Delivered,69.31
+100289,2025-09-09,298,Debit Card,Zone 4,Delivered,80.49
+100290,2025-08-06,777,Debit Card,Zone 2,Delivered,62.91
+100291,2024-03-02,740,UPI,Zone 2,Cancelled,101.99
+100292,2025-01-23,1099,UPI,Zone 2,Delivered,68.2
+100293,2025-05-12,912,Credit Card,Zone 3,Delivered,112.5
+100294,2025-05-02,541,UPI,Zone 1,Delivered,66.3
+100295,2025-08-14,1189,COD,Zone 2,Delivered,90.87
+100296,2024-07-16,526,UPI,Zone 5,Delivered,126.54
+100297,2025-09-03,328,UPI,Zone 3,Delivered,65.21
+100298,2025-09-18,1063,Credit Card,Zone 3,Delivered,88.6
+100299,2024-09-05,474,Credit Card,Zone 1,Delivered,67.86
+100300,2025-07-12,777,Credit Card,Zone 2,Delivered,53.08
+100301,2025-07-15,769,Net Banking,Zone 4,Delivered,61.04
+100302,2024-07-18,1057,UPI,Zone 1,Delivered,50.54
+100303,2025-10-06,174,COD,Zone 2,Delivered,62.72
+100304,2024-11-03,362,Credit Card,Zone 5,Delivered,76.73
+100305,2024-04-19,455,COD,Zone 3,Delivered,76.31
+100306,2024-03-14,169,Debit Card,Zone 3,Delivered,95.48
+100307,2025-10-03,94,COD,Zone 1,Delivered,48.57
+100308,2024-09-04,509,Debit Card,Zone 1,Delivered,57.28
+100309,2024-04-03,1167,COD,Zone 4,Delivered,127.45
+100310,2025-04-30,987,UPI,Zone 4,Delivered,93.97
+100311,2024-08-09,717,UPI,Zone 1,Delivered,68.44
+100312,2024-05-13,988,Debit Card,Zone 4,Delivered,112.45
+100313,2025-03-21,204,UPI,Zone 2,Processing,83.51
+100314,2024-01-25,1163,UPI,Zone 3,Cancelled,83.99
+100315,2024-09-04,747,Debit Card,Zone 2,Delivered,54.89
+100316,2024-02-25,177,Net Banking,Zone 1,Delivered,83.98
+100317,2025-05-02,490,UPI,Zone 5,Delivered,93.07
+100318,2025-11-16,1174,UPI,Zone 1,Delivered,42.05
+100319,2024-12-18,31,COD,Zone 4,Delivered,128.84
+100320,2024-05-20,966,Credit Card,Zone 5,Delivered,115.48
+100321,2025-11-08,368,UPI,Zone 2,Delivered,44.85
+100322,2025-01-02,808,Net Banking,Zone 5,Delivered,90.77
+100323,2024-03-02,689,COD,Zone 2,Delivered,76.68
+100324,2024-05-19,228,Debit Card,Zone 1,Delivered,58.01
+100325,2024-01-06,87,UPI,Zone 1,Delivered,70.77
+100326,2025-07-06,618,UPI,Zone 3,Delivered,59.67
+100327,2025-09-24,463,UPI,Zone 3,Delivered,86.38
+100328,2024-12-30,1043,UPI,Zone 4,Delivered,66.95
+100329,2024-05-10,418,COD,Zone 1,Delivered,54.19
+100330,2024-04-25,983,COD,Zone 1,Delivered,37.45
+100331,2024-06-11,51,Debit Card,Zone 1,Delivered,50.82
+100332,2024-07-07,858,Debit Card,Zone 1,Delivered,55.82
+100333,2025-11-20,794,Credit Card,Zone 2,Delivered,48.83
+100334,2025-09-05,946,COD,Zone 1,Delivered,77.09
+100335,2025-10-01,783,Credit Card,Zone 3,Cancelled,96.97
+100336,2025-03-18,744,Credit Card,Zone 2,Delivered,89.83
+100337,2024-01-18,1185,UPI,Zone 4,Delivered,117.46
+100338,2024-04-23,1082,COD,Zone 4,Processing,107.98
+100339,2024-06-29,407,UPI,Zone 1,Delivered,61.98
+100340,2025-06-11,826,Debit Card,Zone 1,Delivered,35.11
+100341,2025-12-27,867,Debit Card,Zone 3,Delivered,57.79
+100342,2024-07-31,173,Net Banking,Zone 1,Delivered,46.32
+100343,2024-09-07,113,COD,Zone 2,Cancelled,70.25
+100344,2025-09-25,766,Net Banking,Zone 4,Delivered,119.79
+100345,2025-11-05,23,COD,Zone 2,Delivered,44.48
+100346,2025-07-06,130,UPI,Zone 1,Delivered,59.11
+100347,2025-10-06,1031,UPI,Zone 5,Delivered,70.06
+100348,2025-09-03,698,Debit Card,Zone 1,Delivered,74.46
+100349,2024-10-11,923,COD,Zone 2,Delivered,69.79
+100350,2025-12-18,623,UPI,Zone 4,Delivered,134.22
+100351,2024-11-08,793,Credit Card,Zone 2,Delivered,98.06
+100352,2024-01-12,197,COD,Zone 1,Delivered,49.27
+100353,2024-04-17,796,Debit Card,Zone 2,Processing,72.75
+100354,2024-10-24,5,Credit Card,Zone 4,Delivered,136.49
+100355,2025-04-20,481,Debit Card,Zone 4,Delivered,122.88
+100356,2025-02-10,1086,Debit Card,Zone 4,Delivered,66.89
+100357,2025-06-03,100,COD,Zone 1,Delivered,48.48
+100358,2025-08-29,558,UPI,Zone 1,Delivered,79.49
+100359,2024-09-23,813,Debit Card,Zone 3,Delivered,54.56
+100360,2025-09-28,448,Debit Card,Zone 4,Cancelled,118.83
+100361,2025-10-02,72,Credit Card,Zone 4,Delivered,59.06
+100362,2025-01-15,144,Net Banking,Zone 3,Delivered,110.61
+100363,2025-12-19,157,UPI,Zone 2,Delivered,95.66
+100364,2025-06-07,226,UPI,Zone 2,Delivered,61.2
+100365,2024-04-04,668,UPI,Zone 3,Delivered,68.54
+100366,2024-11-21,952,UPI,Zone 5,Delivered,66.71
+100367,2024-06-19,164,UPI,Zone 4,Delivered,124.0
+100368,2024-09-11,403,COD,Zone 1,Delivered,48.27
+100369,2025-06-06,600,Credit Card,Zone 2,Delivered,86.5
+100370,2024-12-13,434,Net Banking,Zone 2,Delivered,62.05
+100371,2025-08-29,987,Credit Card,Zone 1,Delivered,51.77
+100372,2025-04-06,167,Net Banking,Zone 1,Delivered,52.27
+100373,2025-12-03,647,Credit Card,Zone 1,Delivered,51.82
+100374,2025-03-25,995,COD,Zone 2,Delivered,85.96
+100375,2025-05-07,66,UPI,Zone 2,Delivered,57.75
+100376,2025-11-23,1176,Debit Card,Zone 1,Delivered,44.02
+100377,2024-08-25,251,COD,Zone 5,Delivered,125.54
+100378,2024-01-12,553,UPI,Zone 4,Delivered,68.35
+100379,2024-07-08,334,COD,Zone 1,Delivered,83.97
+100380,2025-07-17,1188,Credit Card,Zone 1,Delivered,51.66
+100381,2025-07-26,841,COD,Zone 1,Delivered,63.27
+100382,2024-05-16,831,Debit Card,Zone 1,Cancelled,70.62
+100383,2025-11-27,423,UPI,Zone 1,Delivered,74.46
+100384,2024-03-08,1110,Credit Card,Zone 2,Delivered,49.85
+100385,2024-02-29,631,UPI,Zone 1,Delivered,51.3
+100386,2025-12-03,910,UPI,Zone 2,Delivered,83.86
+100387,2025-03-06,245,COD,Zone 1,Processing,55.99
+100388,2024-04-05,866,UPI,Zone 4,Delivered,127.97
+100389,2025-10-31,843,UPI,Zone 1,Delivered,57.54
+100390,2025-11-16,238,COD,Zone 2,Delivered,67.11
+100391,2024-10-16,911,Credit Card,Zone 1,Delivered,50.09
+100392,2024-09-28,859,UPI,Zone 3,Delivered,77.41
+100393,2025-12-14,1115,Debit Card,Zone 1,Delivered,42.62
+100394,2024-03-01,343,UPI,Zone 4,Delivered,80.62
+100395,2025-09-16,678,UPI,Zone 2,Delivered,46.96
+100396,2024-05-18,486,UPI,Zone 3,Processing,71.74
+100397,2024-06-15,633,Credit Card,Zone 3,Cancelled,66.13
+100398,2025-05-24,963,COD,Zone 3,Delivered,107.16
+100399,2024-04-18,767,UPI,Zone 3,Delivered,57.39
+100400,2025-03-17,1193,Net Banking,Zone 2,Delivered,76.15
+100401,2025-03-28,482,COD,Zone 2,Delivered,79.76
+100402,2025-03-03,1111,UPI,Zone 4,Delivered,132.19
+100403,2025-04-21,1173,Net Banking,Zone 1,Delivered,43.63
+100404,2025-09-30,744,UPI,Zone 2,Cancelled,50.8
+100405,2025-05-21,160,Credit Card,Zone 2,Delivered,43.81
+100406,2025-08-23,657,Debit Card,Zone 1,Delivered,82.64
+100407,2025-04-05,349,Credit Card,Zone 1,Delivered,63.5
+100408,2025-07-17,273,COD,Zone 4,Delivered,111.29
+100409,2025-05-14,244,UPI,Zone 1,Delivered,75.46
+100410,2025-03-16,345,Credit Card,Zone 4,Delivered,120.77
+100411,2025-05-30,860,Credit Card,Zone 4,Delivered,136.55
+100412,2025-03-31,448,Credit Card,Zone 3,Delivered,67.04
+100413,2025-08-03,1017,UPI,Zone 2,Delivered,72.81
+100414,2024-12-16,904,Credit Card,Zone 2,Delivered,50.4
+100415,2025-01-09,480,UPI,Zone 2,Delivered,77.29
+100416,2025-05-15,1099,UPI,Zone 1,Delivered,65.34
+100417,2024-06-29,740,UPI,Zone 5,Delivered,91.0
+100418,2025-03-07,525,UPI,Zone 1,Delivered,39.55
+100419,2025-02-21,277,Debit Card,Zone 3,Processing,113.16
+100420,2025-09-01,380,COD,Zone 2,Delivered,92.21
+100421,2024-04-28,220,UPI,Zone 4,Delivered,108.41
+100422,2025-01-17,28,Debit Card,Zone 1,Delivered,73.5
+100423,2025-05-31,754,UPI,Zone 3,Delivered,81.48
+100424,2025-03-21,699,UPI,Zone 1,Delivered,64.43
+100425,2024-01-20,793,COD,Zone 5,Delivered,121.05
+100426,2024-11-18,971,Net Banking,Zone 2,Processing,96.46
+100427,2025-05-31,778,UPI,Zone 2,Cancelled,55.93
+100428,2024-05-04,729,Debit Card,Zone 1,Delivered,59.13
+100429,2024-08-02,985,COD,Zone 4,Delivered,118.39
+100430,2025-09-23,271,Credit Card,Zone 4,Delivered,67.29
+100431,2025-01-07,24,COD,Zone 4,Delivered,76.44
+100432,2025-03-11,649,Credit Card,Zone 2,Cancelled,97.3
+100433,2025-01-14,1019,Credit Card,Zone 1,Delivered,83.9
+100434,2025-11-11,1174,COD,Zone 1,Delivered,68.87
+100435,2024-07-01,201,COD,Zone 5,Delivered,144.8
+100436,2025-11-22,1024,UPI,Zone 2,Delivered,98.59
+100437,2024-07-31,18,COD,Zone 4,Delivered,78.9
+100438,2024-11-18,722,UPI,Zone 2,Delivered,66.62
+100439,2024-10-11,566,Net Banking,Zone 4,Delivered,72.67
+100440,2024-10-01,946,Debit Card,Zone 3,Cancelled,56.21
+100441,2025-06-23,329,UPI,Zone 1,Delivered,58.87
+100442,2025-12-15,764,UPI,Zone 1,Delivered,64.86
+100443,2025-05-07,69,COD,Zone 5,Delivered,110.93
+100444,2025-08-17,909,COD,Zone 4,Delivered,78.98
+100445,2024-09-11,929,Debit Card,Zone 3,Processing,51.31
+100446,2025-03-08,849,UPI,Zone 4,Delivered,133.87
+100447,2025-04-17,1103,Credit Card,Zone 4,Delivered,79.55
+100448,2025-08-23,374,UPI,Zone 2,Delivered,98.66
+100449,2024-04-26,786,Net Banking,Zone 3,Delivered,82.95
+100450,2024-04-30,422,UPI,Zone 1,Delivered,57.11
+100451,2024-04-21,693,COD,Zone 5,Delivered,91.9
+100452,2025-06-01,46,Debit Card,Zone 3,Delivered,99.61
+100453,2025-06-02,1119,Credit Card,Zone 1,Delivered,45.36
+100454,2024-01-23,901,UPI,Zone 1,Delivered,44.89
+100455,2024-02-16,666,Debit Card,Zone 1,Delivered,77.86
+100456,2025-04-07,1061,Credit Card,Zone 3,Delivered,58.34
+100457,2024-10-21,951,Net Banking,Zone 1,Delivered,50.47
+100458,2024-09-06,562,Debit Card,Zone 1,Delivered,74.43
+100459,2024-07-10,1080,Debit Card,Zone 3,Delivered,115.22
+100460,2024-09-16,1050,Debit Card,Zone 2,Delivered,91.75
+100461,2025-05-29,400,UPI,Zone 1,Delivered,64.29
+100462,2025-12-29,175,UPI,Zone 1,Delivered,59.13
+100463,2024-08-01,211,UPI,Zone 4,Delivered,90.45
+100464,2024-12-13,227,Credit Card,Zone 2,Cancelled,43.0
+100465,2025-07-23,608,Credit Card,Zone 2,Delivered,86.29
+100466,2025-04-28,699,UPI,Zone 2,Delivered,48.16
+100467,2024-12-07,409,Debit Card,Zone 5,Delivered,69.22
+100468,2025-03-12,1167,UPI,Zone 2,Delivered,45.4
+100469,2024-06-03,1090,Credit Card,Zone 1,Delivered,40.19
+100470,2025-10-10,1003,COD,Zone 2,Delivered,63.96
+100471,2024-03-01,1165,Credit Card,Zone 2,Delivered,59.15
+100472,2025-07-18,210,Debit Card,Zone 4,Delivered,115.57
+100473,2025-09-14,423,COD,Zone 1,Delivered,65.39
+100474,2025-05-11,87,UPI,Zone 3,Delivered,108.3
+100475,2025-01-27,382,Debit Card,Zone 4,Delivered,132.87
+100476,2025-07-12,606,Debit Card,Zone 3,Delivered,79.21
+100477,2025-11-01,1013,UPI,Zone 2,Delivered,80.07
+100478,2025-02-25,390,COD,Zone 1,Delivered,72.38
+100479,2024-03-27,159,Credit Card,Zone 1,Cancelled,68.09
+100480,2024-08-05,59,Credit Card,Zone 5,Delivered,121.68
+100481,2024-02-09,825,Net Banking,Zone 4,Delivered,67.61
+100482,2025-03-29,22,UPI,Zone 1,Delivered,41.29
+100483,2025-06-20,226,Net Banking,Zone 1,Delivered,72.69
+100484,2024-02-13,43,COD,Zone 5,Delivered,122.07
+100485,2025-01-19,1191,Credit Card,Zone 1,Delivered,52.7
+100486,2025-04-25,670,COD,Zone 2,Delivered,86.31
+100487,2024-04-25,885,UPI,Zone 1,Delivered,54.23
+100488,2024-04-19,212,Credit Card,Zone 3,Delivered,113.71
+100489,2024-07-03,745,Debit Card,Zone 4,Delivered,100.62
+100490,2024-06-17,36,UPI,Zone 2,Delivered,61.73
+100491,2024-10-23,889,Debit Card,Zone 5,Delivered,74.74
+100492,2024-11-23,358,Debit Card,Zone 5,Delivered,110.61
+100493,2024-04-19,357,UPI,Zone 2,Delivered,51.15
+100494,2025-10-17,180,Net Banking,Zone 1,Delivered,41.89
+100495,2025-02-04,789,UPI,Zone 1,Delivered,66.81
+100496,2025-08-25,276,UPI,Zone 1,Delivered,65.32
+100497,2025-08-18,1193,UPI,Zone 2,Delivered,71.92
+100498,2025-01-07,963,Net Banking,Zone 2,Delivered,96.21
+100499,2025-09-11,479,Credit Card,Zone 1,Delivered,64.59
+100500,2024-03-15,41,UPI,Zone 4,Delivered,100.72
+100501,2025-07-19,1049,Debit Card,Zone 2,Delivered,100.49
+100502,2025-10-10,792,UPI,Zone 3,Delivered,97.19
+100503,2024-03-13,254,UPI,Zone 4,Delivered,135.95
+100504,2025-09-27,509,UPI,Zone 5,Cancelled,146.86
+100505,2024-01-19,499,Credit Card,Zone 2,Delivered,55.31
+100506,2025-09-24,1030,Debit Card,Zone 4,Delivered,125.82
+100507,2025-10-03,722,UPI,Zone 4,Delivered,61.85
+100508,2025-08-31,471,Credit Card,Zone 3,Delivered,65.84
+100509,2025-09-28,127,UPI,Zone 3,Delivered,93.83
+100510,2025-07-22,869,COD,Zone 2,Delivered,75.5
+100511,2025-09-21,937,UPI,Zone 4,Delivered,134.4
+100512,2025-04-27,942,COD,Zone 1,Delivered,75.71
+100513,2024-08-20,362,UPI,Zone 4,Delivered,96.13
+100514,2024-08-25,848,Credit Card,Zone 4,Delivered,127.97
+100515,2024-01-23,783,Credit Card,Zone 3,Delivered,81.67
+100516,2025-11-02,877,Debit Card,Zone 2,Delivered,74.72
+100517,2025-11-15,928,Debit Card,Zone 2,Delivered,65.36
+100518,2024-01-25,367,Credit Card,Zone 3,Delivered,74.94
+100519,2025-06-21,536,UPI,Zone 5,Delivered,154.16
+100520,2025-05-08,807,UPI,Zone 5,Delivered,65.95
+100521,2025-11-10,1119,Credit Card,Zone 1,Delivered,45.2
+100522,2024-10-14,199,Debit Card,Zone 4,Processing,103.75
+100523,2024-10-20,1050,UPI,Zone 1,Delivered,67.34
+100524,2025-06-01,1142,UPI,Zone 2,Delivered,59.93
+100525,2025-03-29,279,UPI,Zone 3,Delivered,113.46
+100526,2025-01-01,181,UPI,Zone 2,Delivered,96.62
+100527,2024-01-21,1110,Debit Card,Zone 4,Delivered,138.02
+100528,2024-05-30,58,Credit Card,Zone 1,Delivered,72.09
+100529,2025-03-29,1080,UPI,Zone 4,Delivered,93.22
+100530,2024-10-10,961,Debit Card,Zone 2,Delivered,100.14
+100531,2024-01-15,954,COD,Zone 1,Delivered,60.97
+100532,2025-10-25,1083,UPI,Zone 1,Delivered,43.1
+100533,2024-07-17,1057,Credit Card,Zone 3,Delivered,116.64
+100534,2025-03-19,968,Credit Card,Zone 1,Delivered,75.32
+100535,2025-03-21,91,UPI,Zone 4,Delivered,91.25
+100536,2025-01-20,1017,COD,Zone 5,Delivered,104.26
+100537,2025-12-21,57,Credit Card,Zone 3,Delivered,73.84
+100538,2024-05-25,333,UPI,Zone 1,Delivered,38.88
+100539,2024-09-10,100,COD,Zone 1,Delivered,45.6
+100540,2025-07-19,437,Credit Card,Zone 1,Delivered,70.73
+100541,2024-02-01,743,COD,Zone 2,Delivered,89.91
+100542,2025-05-27,726,COD,Zone 3,Delivered,105.29
+100543,2025-09-01,546,Credit Card,Zone 5,Delivered,80.81
+100544,2025-07-20,821,Credit Card,Zone 4,Cancelled,78.66
+100545,2025-05-16,501,UPI,Zone 3,Delivered,50.51
+100546,2025-12-30,947,Debit Card,Zone 1,Delivered,60.21
+100547,2025-03-14,1037,UPI,Zone 3,Delivered,74.88
+100548,2024-05-01,31,UPI,Zone 5,Delivered,136.2
+100549,2025-02-07,574,UPI,Zone 1,Delivered,70.58
+100550,2024-01-11,886,COD,Zone 2,Delivered,77.16
+100551,2025-01-10,944,UPI,Zone 1,Delivered,72.47
+100552,2024-03-12,378,Credit Card,Zone 4,Processing,114.3
+100553,2025-06-08,1112,UPI,Zone 2,Delivered,64.37
+100554,2025-07-20,1185,Debit Card,Zone 4,Delivered,127.88
+100555,2025-08-28,39,UPI,Zone 1,Delivered,78.03
+100556,2024-04-04,740,Credit Card,Zone 1,Delivered,63.28
+100557,2024-11-21,415,Credit Card,Zone 2,Processing,102.85
+100558,2025-06-15,607,UPI,Zone 1,Delivered,35.37
+100559,2024-07-08,417,UPI,Zone 3,Cancelled,95.72
+100560,2024-01-12,25,UPI,Zone 1,Delivered,44.24
+100561,2025-04-06,1021,COD,Zone 1,Delivered,65.8
+100562,2025-09-22,982,COD,Zone 2,Delivered,46.97
+100563,2025-08-16,854,UPI,Zone 5,Delivered,109.24
+100564,2025-11-05,127,UPI,Zone 5,Delivered,119.44
+100565,2025-10-09,181,COD,Zone 2,Delivered,77.85
+100566,2024-07-26,18,Credit Card,Zone 1,Delivered,68.77
+100567,2025-11-24,570,UPI,Zone 5,Delivered,137.16
+100568,2025-04-07,671,UPI,Zone 1,Delivered,67.13
+100569,2025-09-13,286,Credit Card,Zone 5,Delivered,101.97
+100570,2024-11-09,701,Debit Card,Zone 4,Delivered,89.67
+100571,2025-03-19,1141,Debit Card,Zone 1,Delivered,48.56
+100572,2025-01-01,1136,UPI,Zone 3,Delivered,80.84
+100573,2024-03-21,1077,COD,Zone 2,Delivered,77.9
+100574,2024-12-09,853,Net Banking,Zone 1,Delivered,76.4
+100575,2024-03-09,1069,Credit Card,Zone 1,Delivered,51.89
+100576,2025-01-03,319,COD,Zone 1,Delivered,65.3
+100577,2024-09-18,478,UPI,Zone 3,Cancelled,83.32
+100578,2024-08-05,972,Net Banking,Zone 1,Delivered,80.02
+100579,2024-06-19,111,UPI,Zone 1,Delivered,51.7
+100580,2024-04-23,998,COD,Zone 4,Delivered,62.01
+100581,2025-03-22,671,UPI,Zone 1,Delivered,65.44
+100582,2024-02-22,689,Debit Card,Zone 3,Delivered,106.94
+100583,2024-02-28,666,Debit Card,Zone 2,Delivered,85.82
+100584,2024-01-13,1102,Credit Card,Zone 2,Delivered,60.06
+100585,2025-11-10,207,UPI,Zone 4,Delivered,100.43
+100586,2025-10-29,651,COD,Zone 3,Delivered,105.57
+100587,2024-03-24,64,UPI,Zone 5,Delivered,141.68
+100588,2024-09-16,218,UPI,Zone 1,Delivered,36.07
+100589,2025-03-02,546,Debit Card,Zone 4,Delivered,99.68
+100590,2024-11-23,1062,COD,Zone 4,Delivered,84.81
+100591,2025-09-18,561,UPI,Zone 2,Delivered,94.51
+100592,2025-06-08,988,COD,Zone 1,Delivered,51.93
+100593,2025-01-30,907,UPI,Zone 5,Cancelled,111.76
+100594,2024-03-21,579,Credit Card,Zone 3,Cancelled,63.09
+100595,2025-01-09,1018,COD,Zone 4,Delivered,91.52
+100596,2024-06-03,885,COD,Zone 4,Delivered,90.85
+100597,2024-12-17,506,Debit Card,Zone 3,Processing,60.84
+100598,2024-07-02,973,Credit Card,Zone 3,Delivered,95.38
+100599,2025-11-08,911,Debit Card,Zone 2,Delivered,45.84
+100600,2025-08-07,455,COD,Zone 3,Delivered,84.93
+100601,2025-01-27,71,Credit Card,Zone 1,Delivered,48.13
+100602,2024-02-29,1142,UPI,Zone 3,Delivered,102.69
+100603,2025-05-21,561,UPI,Zone 1,Processing,81.15
+100604,2025-03-10,507,Credit Card,Zone 3,Delivered,93.85
+100605,2025-05-02,773,UPI,Zone 1,Delivered,64.39
+100606,2024-11-08,550,COD,Zone 1,Delivered,51.48
+100607,2025-11-28,29,Credit Card,Zone 1,Delivered,80.47
+100608,2024-02-21,728,Credit Card,Zone 2,Delivered,61.53
+100609,2024-05-30,960,Credit Card,Zone 1,Delivered,71.88
+100610,2025-08-18,1175,Credit Card,Zone 4,Delivered,91.34
+100611,2024-01-10,461,Credit Card,Zone 4,Delivered,74.82
+100612,2025-08-02,1172,COD,Zone 1,Delivered,76.17
+100613,2024-02-14,854,UPI,Zone 5,Delivered,103.19
+100614,2024-07-26,22,COD,Zone 3,Delivered,91.8
+100615,2024-03-25,547,Debit Card,Zone 1,Delivered,36.7
+100616,2025-03-13,1192,Debit Card,Zone 1,Delivered,84.99
+100617,2025-09-07,945,COD,Zone 4,Cancelled,65.64
+100618,2024-02-05,8,UPI,Zone 5,Delivered,136.09
+100619,2025-10-18,810,UPI,Zone 4,Delivered,77.24
+100620,2025-08-31,336,UPI,Zone 4,Delivered,90.55
+100621,2025-09-27,990,COD,Zone 5,Delivered,117.71
+100622,2024-09-15,609,Net Banking,Zone 2,Delivered,83.29
+100623,2024-07-08,217,COD,Zone 2,Delivered,58.98
+100624,2025-02-23,202,Debit Card,Zone 2,Delivered,77.3
+100625,2024-06-22,471,Credit Card,Zone 2,Delivered,80.18
+100626,2025-01-30,10,UPI,Zone 5,Delivered,80.31
+100627,2024-07-26,1031,Debit Card,Zone 4,Delivered,111.49
+100628,2025-05-11,1166,COD,Zone 2,Delivered,80.47
+100629,2024-10-24,975,COD,Zone 1,Delivered,49.81
+100630,2024-02-20,495,Debit Card,Zone 5,Delivered,106.28
+100631,2025-08-21,151,COD,Zone 2,Delivered,55.96
+100632,2024-07-09,1162,UPI,Zone 3,Delivered,56.76
+100633,2025-03-05,996,Debit Card,Zone 1,Delivered,72.63
+100634,2024-06-18,656,COD,Zone 5,Delivered,158.45
+100635,2024-07-25,935,UPI,Zone 1,Delivered,71.03
+100636,2025-04-23,200,Credit Card,Zone 5,Delivered,99.04
+100637,2025-05-22,660,UPI,Zone 1,Delivered,58.41
+100638,2024-06-02,818,UPI,Zone 1,Delivered,42.51
+100639,2024-12-07,560,UPI,Zone 4,Delivered,117.07
+100640,2024-06-15,1004,Credit Card,Zone 2,Delivered,87.52
+100641,2024-07-19,139,UPI,Zone 1,Delivered,79.8
+100642,2025-02-01,1157,Debit Card,Zone 2,Delivered,59.79
+100643,2025-10-10,28,UPI,Zone 1,Delivered,40.44
+100644,2024-08-07,495,UPI,Zone 4,Delivered,104.72
+100645,2025-11-05,1176,Net Banking,Zone 3,Delivered,117.22
+100646,2024-01-18,891,UPI,Zone 2,Cancelled,48.6
+100647,2025-04-02,835,Credit Card,Zone 4,Delivered,118.1
+100648,2025-03-28,366,Debit Card,Zone 1,Delivered,51.5
+100649,2025-12-08,65,COD,Zone 2,Cancelled,54.67
+100650,2024-06-10,710,UPI,Zone 1,Delivered,83.83
+100651,2024-08-15,1165,Net Banking,Zone 1,Delivered,42.94
+100652,2024-08-16,73,Credit Card,Zone 2,Cancelled,48.88
+100653,2025-09-30,173,Credit Card,Zone 1,Delivered,49.59
+100654,2025-02-17,822,COD,Zone 2,Delivered,102.95
+100655,2024-05-14,433,Credit Card,Zone 2,Delivered,63.19
+100656,2025-03-29,543,Credit Card,Zone 1,Delivered,56.39
+100657,2025-09-15,471,Credit Card,Zone 1,Processing,44.32
+100658,2024-06-30,964,Credit Card,Zone 1,Delivered,42.41
+100659,2024-09-25,139,Credit Card,Zone 2,Delivered,88.93
+100660,2024-08-12,833,Credit Card,Zone 3,Delivered,73.23
+100661,2024-04-08,409,Credit Card,Zone 2,Delivered,69.39
+100662,2024-09-02,171,Credit Card,Zone 2,Delivered,66.36
+100663,2025-03-31,369,UPI,Zone 2,Delivered,77.33
+100664,2024-08-21,765,Debit Card,Zone 5,Delivered,159.21
+100665,2024-07-23,1046,UPI,Zone 2,Delivered,99.41
+100666,2024-04-09,882,UPI,Zone 5,Delivered,109.63
+100667,2024-12-11,49,UPI,Zone 2,Delivered,92.73
+100668,2024-11-19,797,UPI,Zone 1,Delivered,72.74
+100669,2024-08-25,65,Credit Card,Zone 1,Delivered,40.03
+100670,2025-10-05,864,UPI,Zone 4,Delivered,107.42
+100671,2024-01-10,55,UPI,Zone 4,Delivered,130.32
+100672,2025-05-25,540,UPI,Zone 1,Delivered,60.37
+100673,2024-03-29,387,Net Banking,Zone 4,Delivered,67.25
+100674,2024-01-09,830,UPI,Zone 4,Delivered,120.64
+100675,2025-10-26,193,Debit Card,Zone 1,Delivered,75.5
+100676,2024-12-06,31,Net Banking,Zone 4,Delivered,66.85
+100677,2025-08-26,956,Credit Card,Zone 3,Processing,56.2
+100678,2024-02-06,1172,Credit Card,Zone 4,Delivered,132.73
+100679,2024-03-29,503,Net Banking,Zone 4,Delivered,90.51
+100680,2024-03-17,200,Credit Card,Zone 1,Delivered,69.62
+100681,2025-03-05,947,COD,Zone 1,Delivered,67.3
+100682,2024-05-18,1014,UPI,Zone 1,Cancelled,44.46
+100683,2024-12-26,966,UPI,Zone 4,Delivered,137.02
+100684,2025-03-15,693,Net Banking,Zone 5,Delivered,79.58
+100685,2025-06-26,125,COD,Zone 3,Delivered,95.35
+100686,2025-08-17,82,COD,Zone 2,Delivered,92.43
+100687,2024-10-28,1125,COD,Zone 1,Delivered,83.0
+100688,2025-06-17,565,COD,Zone 3,Delivered,93.53
+100689,2024-07-27,43,UPI,Zone 5,Cancelled,149.87
+100690,2025-09-30,247,Credit Card,Zone 1,Delivered,40.06
+100691,2025-04-13,962,UPI,Zone 2,Cancelled,98.95
+100692,2025-04-30,842,Credit Card,Zone 1,Delivered,37.57
+100693,2024-11-07,6,UPI,Zone 2,Delivered,55.84
+100694,2025-04-05,301,Debit Card,Zone 1,Delivered,42.77
+100695,2025-06-22,1090,UPI,Zone 2,Delivered,92.97
+100696,2024-12-09,307,Net Banking,Zone 1,Delivered,55.55
+100697,2025-10-16,633,COD,Zone 2,Delivered,97.86
+100698,2024-09-04,461,UPI,Zone 3,Delivered,64.44
+100699,2024-06-25,747,Debit Card,Zone 5,Processing,155.0
+100700,2025-07-08,1021,Credit Card,Zone 2,Delivered,77.36
+100701,2025-11-30,575,COD,Zone 2,Delivered,96.43
+100702,2025-01-08,734,COD,Zone 2,Delivered,49.29
+100703,2024-08-04,84,Net Banking,Zone 2,Delivered,56.46
+100704,2025-03-07,596,UPI,Zone 2,Delivered,72.8
+100705,2025-05-18,1069,UPI,Zone 4,Delivered,107.81
+100706,2025-10-24,1005,UPI,Zone 2,Delivered,88.04
+100707,2025-02-06,571,Debit Card,Zone 2,Delivered,64.85
+100708,2024-03-14,937,Debit Card,Zone 4,Delivered,64.84
+100709,2024-11-25,341,Net Banking,Zone 2,Delivered,68.41
+100710,2025-02-21,1052,Debit Card,Zone 1,Delivered,44.04
+100711,2024-06-21,540,Credit Card,Zone 1,Delivered,79.49
+100712,2024-07-08,269,Net Banking,Zone 4,Delivered,68.45
+100713,2024-07-22,572,UPI,Zone 3,Delivered,66.24
+100714,2024-11-29,1137,Credit Card,Zone 3,Delivered,86.35
+100715,2024-07-22,966,UPI,Zone 2,Processing,52.27
+100716,2024-05-26,111,UPI,Zone 3,Delivered,82.07
+100717,2024-06-02,902,UPI,Zone 1,Delivered,60.48
+100718,2024-12-28,734,UPI,Zone 2,Delivered,94.5
+100719,2024-03-24,463,COD,Zone 1,Delivered,56.32
+100720,2024-10-23,974,COD,Zone 1,Delivered,84.34
+100721,2024-11-02,724,Debit Card,Zone 2,Delivered,55.38
+100722,2025-12-30,893,COD,Zone 2,Delivered,65.23
+100723,2024-04-13,278,UPI,Zone 2,Delivered,88.83
+100724,2024-07-22,483,UPI,Zone 3,Delivered,77.95
+100725,2024-12-06,264,UPI,Zone 2,Delivered,94.33
+100726,2025-07-13,275,Debit Card,Zone 2,Delivered,98.29
+100727,2025-05-01,468,Debit Card,Zone 2,Delivered,82.91
+100728,2024-04-22,683,Debit Card,Zone 1,Delivered,74.06
+100729,2024-07-14,745,Debit Card,Zone 1,Delivered,46.3
+100730,2024-12-14,521,Credit Card,Zone 2,Delivered,85.97
+100731,2024-10-27,578,COD,Zone 2,Delivered,63.67
+100732,2025-06-08,653,Debit Card,Zone 1,Delivered,62.97
+100733,2025-11-24,443,UPI,Zone 1,Delivered,64.28
+100734,2024-01-13,1183,Credit Card,Zone 1,Delivered,64.64
+100735,2024-02-12,1151,Credit Card,Zone 4,Delivered,140.12
+100736,2024-05-22,1084,COD,Zone 3,Delivered,58.51
+100737,2024-11-12,1158,Credit Card,Zone 2,Delivered,94.99
+100738,2025-03-21,951,Credit Card,Zone 2,Delivered,74.57
+100739,2025-09-27,15,Debit Card,Zone 1,Delivered,83.88
+100740,2025-11-01,495,Debit Card,Zone 3,Delivered,77.04
+100741,2024-09-01,788,UPI,Zone 2,Delivered,97.73
+100742,2024-12-05,289,Credit Card,Zone 4,Processing,96.57
+100743,2024-10-03,638,COD,Zone 1,Delivered,48.56
+100744,2024-01-21,608,Net Banking,Zone 4,Delivered,84.07
+100745,2025-09-24,423,UPI,Zone 1,Delivered,74.42
+100746,2024-02-03,809,UPI,Zone 1,Delivered,47.56
+100747,2024-02-21,873,UPI,Zone 3,Delivered,77.92
+100748,2024-01-31,688,Credit Card,Zone 3,Delivered,78.93
+100749,2025-10-26,1186,UPI,Zone 4,Delivered,71.58
+100750,2024-09-12,966,Credit Card,Zone 2,Delivered,58.14
+100751,2025-05-23,933,Credit Card,Zone 2,Delivered,44.92
+100752,2025-09-21,874,Credit Card,Zone 3,Delivered,103.14
+100753,2025-09-02,494,UPI,Zone 1,Processing,83.28
+100754,2025-04-06,336,Credit Card,Zone 1,Delivered,60.37
+100755,2025-03-27,84,UPI,Zone 1,Delivered,69.69
+100756,2025-12-30,304,COD,Zone 2,Delivered,71.03
+100757,2024-07-30,538,COD,Zone 2,Delivered,59.84
+100758,2024-01-01,553,COD,Zone 5,Processing,148.8
+100759,2024-06-29,698,Debit Card,Zone 3,Delivered,97.49
+100760,2024-02-18,1016,Debit Card,Zone 1,Delivered,46.94
+100761,2025-07-01,1075,Net Banking,Zone 5,Delivered,74.49
+100762,2025-09-07,725,Credit Card,Zone 1,Delivered,55.5
+100763,2025-04-27,399,Credit Card,Zone 1,Delivered,75.94
+100764,2025-06-30,406,Debit Card,Zone 1,Delivered,50.19
+100765,2024-11-18,667,UPI,Zone 1,Delivered,80.14
+100766,2025-04-27,357,UPI,Zone 3,Delivered,122.1
+100767,2024-05-25,948,UPI,Zone 2,Cancelled,99.68
+100768,2024-03-09,313,Credit Card,Zone 2,Delivered,101.82
+100769,2025-12-21,303,COD,Zone 2,Delivered,53.66
+100770,2025-10-30,173,Debit Card,Zone 3,Delivered,99.03
+100771,2025-03-17,1128,UPI,Zone 2,Processing,93.63
+100772,2024-08-13,150,COD,Zone 1,Delivered,36.64
+100773,2024-08-28,93,COD,Zone 3,Delivered,93.04
+100774,2025-02-07,248,Credit Card,Zone 2,Delivered,103.6
+100775,2024-01-13,1114,COD,Zone 2,Delivered,58.49
+100776,2025-09-19,251,UPI,Zone 5,Delivered,73.41
+100777,2024-12-17,377,UPI,Zone 2,Delivered,64.76
+100778,2025-05-30,129,Debit Card,Zone 4,Delivered,78.41
+100779,2024-07-16,734,Debit Card,Zone 1,Delivered,42.94
+100780,2025-06-25,988,UPI,Zone 5,Processing,125.34
+100781,2025-03-20,108,UPI,Zone 2,Delivered,65.48
+100782,2025-06-11,746,Debit Card,Zone 4,Delivered,116.37
+100783,2024-03-16,1193,Credit Card,Zone 5,Delivered,149.89
+100784,2024-08-25,505,UPI,Zone 2,Delivered,65.24
+100785,2025-08-28,365,UPI,Zone 1,Delivered,81.19
+100786,2024-07-19,314,Credit Card,Zone 3,Delivered,95.45
+100787,2024-02-11,812,UPI,Zone 2,Delivered,82.21
+100788,2024-11-24,652,COD,Zone 4,Delivered,116.97
+100789,2024-04-03,981,UPI,Zone 3,Delivered,76.21
+100790,2025-02-15,942,Credit Card,Zone 1,Delivered,46.31
+100791,2024-01-03,148,Debit Card,Zone 1,Delivered,63.73
+100792,2025-10-24,479,UPI,Zone 2,Delivered,46.24
+100793,2024-02-26,1109,Debit Card,Zone 4,Delivered,92.15
+100794,2025-10-29,601,UPI,Zone 4,Delivered,63.28
+100795,2025-09-24,724,UPI,Zone 4,Delivered,121.86
+100796,2025-01-28,704,UPI,Zone 2,Cancelled,72.85
+100797,2024-05-15,1131,Debit Card,Zone 4,Cancelled,61.88
+100798,2025-11-17,77,UPI,Zone 2,Delivered,65.68
+100799,2025-08-25,1067,UPI,Zone 5,Delivered,71.18
+100800,2025-12-26,439,UPI,Zone 4,Delivered,84.14
+100801,2024-10-03,905,UPI,Zone 2,Delivered,45.2
+100802,2024-11-08,176,Debit Card,Zone 1,Delivered,72.3
+100803,2025-04-22,976,Debit Card,Zone 4,Delivered,119.41
+100804,2025-10-04,406,COD,Zone 5,Delivered,98.56
+100805,2025-09-07,586,Net Banking,Zone 2,Delivered,52.07
+100806,2025-10-05,1073,UPI,Zone 4,Delivered,110.61
+100807,2024-05-25,144,Credit Card,Zone 5,Delivered,80.37
+100808,2025-02-25,650,Debit Card,Zone 1,Delivered,59.42
+100809,2024-02-21,315,UPI,Zone 2,Delivered,77.61
+100810,2025-01-24,284,Net Banking,Zone 3,Delivered,111.41
+100811,2024-12-24,1135,Debit Card,Zone 3,Delivered,118.42
+100812,2025-12-08,396,UPI,Zone 3,Delivered,96.61
+100813,2025-04-12,806,Credit Card,Zone 1,Delivered,48.16
+100814,2024-11-01,417,UPI,Zone 4,Processing,127.01
+100815,2025-06-22,713,COD,Zone 1,Delivered,45.66
+100816,2024-05-13,860,Credit Card,Zone 1,Delivered,47.04
+100817,2025-01-07,397,COD,Zone 5,Delivered,120.46
+100818,2024-06-29,883,Credit Card,Zone 4,Delivered,77.71
+100819,2024-04-29,249,Debit Card,Zone 2,Delivered,92.69
+100820,2024-12-20,315,UPI,Zone 1,Delivered,45.75
+100821,2024-10-25,917,Debit Card,Zone 1,Delivered,58.28
+100822,2025-09-08,291,Credit Card,Zone 3,Delivered,53.79
+100823,2024-10-27,434,Credit Card,Zone 4,Delivered,79.11
+100824,2024-10-27,929,COD,Zone 2,Delivered,91.18
+100825,2024-08-31,272,Debit Card,Zone 4,Delivered,138.65
+100826,2025-04-30,1145,UPI,Zone 3,Delivered,105.28
+100827,2024-12-19,1133,Credit Card,Zone 1,Delivered,72.72
+100828,2025-07-31,133,Credit Card,Zone 2,Delivered,70.16
+100829,2024-11-19,907,UPI,Zone 3,Delivered,122.12
+100830,2024-04-02,665,UPI,Zone 1,Processing,39.31
+100831,2024-10-09,207,COD,Zone 3,Delivered,76.49
+100832,2025-07-24,1125,UPI,Zone 1,Delivered,81.75
+100833,2024-07-18,757,UPI,Zone 3,Delivered,103.87
+100834,2024-03-09,373,Credit Card,Zone 2,Processing,63.31
+100835,2024-04-22,498,UPI,Zone 2,Delivered,96.82
+100836,2024-08-24,920,Debit Card,Zone 5,Cancelled,150.02
+100837,2024-03-20,1165,COD,Zone 3,Delivered,101.84
+100838,2025-03-06,462,UPI,Zone 2,Delivered,43.3
+100839,2024-07-08,1165,Credit Card,Zone 2,Delivered,99.21
+100840,2025-01-02,646,UPI,Zone 1,Delivered,44.21
+100841,2025-09-18,234,COD,Zone 4,Delivered,97.16
+100842,2025-06-19,229,Credit Card,Zone 3,Delivered,95.52
+100843,2025-03-31,275,UPI,Zone 1,Delivered,80.96
+100844,2025-10-11,190,Credit Card,Zone 3,Delivered,51.65
+100845,2024-02-09,949,Debit Card,Zone 2,Delivered,72.64
+100846,2024-01-10,902,UPI,Zone 1,Delivered,52.47
+100847,2025-08-02,1002,UPI,Zone 2,Delivered,49.85
+100848,2025-03-30,889,Debit Card,Zone 3,Delivered,65.39
+100849,2024-08-14,331,Credit Card,Zone 3,Delivered,95.21
+100850,2024-11-29,1087,UPI,Zone 5,Delivered,83.92
+100851,2025-05-12,248,Credit Card,Zone 1,Delivered,63.56
+100852,2024-09-09,996,Debit Card,Zone 5,Delivered,80.02
+100853,2024-06-02,119,Net Banking,Zone 2,Delivered,49.53
+100854,2024-11-23,428,Credit Card,Zone 4,Processing,95.05
+100855,2025-10-01,172,COD,Zone 2,Delivered,48.41
+100856,2024-04-26,779,UPI,Zone 3,Delivered,76.51
+100857,2024-02-14,821,COD,Zone 5,Cancelled,106.66
+100858,2025-04-17,684,Credit Card,Zone 3,Delivered,78.19
+100859,2025-07-13,586,Debit Card,Zone 5,Delivered,105.77
+100860,2024-12-13,429,Credit Card,Zone 5,Delivered,110.49
+100861,2025-05-01,411,UPI,Zone 4,Delivered,122.08
+100862,2025-10-02,323,UPI,Zone 3,Delivered,90.64
+100863,2025-11-01,819,COD,Zone 5,Delivered,78.1
+100864,2025-10-19,1165,UPI,Zone 4,Delivered,83.91
+100865,2025-03-20,824,Net Banking,Zone 3,Delivered,83.05
+100866,2024-08-28,381,COD,Zone 4,Delivered,73.17
+100867,2025-12-30,891,Net Banking,Zone 4,Delivered,68.1
+100868,2025-06-23,300,UPI,Zone 3,Delivered,76.38
+100869,2025-04-29,549,Credit Card,Zone 1,Delivered,70.71
+100870,2025-09-19,1030,UPI,Zone 1,Delivered,47.54
+100871,2024-11-21,207,COD,Zone 4,Cancelled,78.02
+100872,2024-09-09,1079,Credit Card,Zone 2,Delivered,93.63
+100873,2024-12-16,849,COD,Zone 1,Delivered,64.44
+100874,2024-10-18,281,Credit Card,Zone 3,Delivered,101.43
+100875,2025-02-27,887,Debit Card,Zone 5,Delivered,68.95
+100876,2025-06-03,800,Credit Card,Zone 1,Delivered,51.1
+100877,2024-03-21,1186,UPI,Zone 2,Delivered,81.98
+100878,2025-03-15,917,COD,Zone 2,Delivered,51.79
+100879,2024-09-24,1187,Debit Card,Zone 1,Delivered,40.39
+100880,2025-11-23,1000,COD,Zone 5,Delivered,89.82
+100881,2025-11-02,829,Debit Card,Zone 4,Delivered,122.69
+100882,2024-06-25,941,UPI,Zone 2,Delivered,80.33
+100883,2025-03-01,443,Credit Card,Zone 4,Delivered,112.55
+100884,2025-01-07,762,UPI,Zone 2,Delivered,48.59
+100885,2024-02-13,406,COD,Zone 2,Delivered,65.16
+100886,2025-05-25,279,Debit Card,Zone 1,Delivered,40.22
+100887,2025-10-07,575,Credit Card,Zone 2,Delivered,90.74
+100888,2024-05-30,2,Debit Card,Zone 2,Delivered,58.25
+100889,2024-08-30,32,UPI,Zone 2,Delivered,56.97
+100890,2024-07-19,604,Credit Card,Zone 5,Processing,141.92
+100891,2024-10-24,589,UPI,Zone 4,Delivered,131.27
+100892,2024-03-04,276,UPI,Zone 1,Delivered,58.26
+100893,2025-12-27,353,Credit Card,Zone 5,Delivered,66.92
+100894,2024-05-08,92,Debit Card,Zone 2,Delivered,44.71
+100895,2024-01-16,916,UPI,Zone 1,Delivered,48.07
+100896,2025-12-15,748,Debit Card,Zone 1,Delivered,48.47
+100897,2025-06-28,321,Debit Card,Zone 2,Delivered,66.63
+100898,2024-08-26,756,Debit Card,Zone 5,Delivered,68.4
+100899,2024-01-12,410,UPI,Zone 1,Delivered,73.88
+100900,2024-11-13,1006,COD,Zone 3,Delivered,56.61
+100901,2025-08-30,1040,COD,Zone 1,Delivered,46.52
+100902,2024-01-04,631,UPI,Zone 1,Delivered,46.77
+100903,2024-01-03,184,Debit Card,Zone 3,Delivered,86.66
+100904,2024-10-16,338,Net Banking,Zone 3,Delivered,89.03
+100905,2025-05-11,613,Debit Card,Zone 2,Delivered,86.06
+100906,2024-02-28,359,UPI,Zone 3,Delivered,93.93
+100907,2025-03-14,795,UPI,Zone 1,Delivered,36.33
+100908,2024-10-25,547,Debit Card,Zone 5,Delivered,104.32
+100909,2025-03-24,888,UPI,Zone 1,Cancelled,65.91
+100910,2024-03-01,553,Credit Card,Zone 1,Delivered,61.51
+100911,2024-07-08,1198,COD,Zone 3,Delivered,83.43
+100912,2025-08-01,884,Credit Card,Zone 1,Delivered,75.61
+100913,2024-02-03,296,Net Banking,Zone 4,Delivered,107.68
+100914,2025-02-12,990,Credit Card,Zone 2,Delivered,92.51
+100915,2024-02-11,462,Net Banking,Zone 4,Processing,110.25
+100916,2025-07-15,404,UPI,Zone 4,Delivered,131.28
+100917,2024-12-27,554,Debit Card,Zone 5,Delivered,105.58
+100918,2024-12-12,566,Debit Card,Zone 4,Delivered,129.48
+100919,2024-09-15,614,UPI,Zone 1,Delivered,37.88
+100920,2025-01-07,863,COD,Zone 3,Delivered,114.59
+100921,2024-01-11,489,Debit Card,Zone 3,Delivered,101.88
+100922,2024-06-21,339,Credit Card,Zone 3,Delivered,115.81
+100923,2024-02-05,33,Net Banking,Zone 1,Delivered,68.79
+100924,2025-01-08,964,COD,Zone 4,Delivered,85.05
+100925,2025-03-06,551,Credit Card,Zone 1,Delivered,79.56
+100926,2025-01-16,915,Net Banking,Zone 4,Delivered,104.13
+100927,2025-08-14,547,UPI,Zone 3,Delivered,104.24
+100928,2025-03-25,589,Debit Card,Zone 1,Delivered,81.85
+100929,2025-01-19,560,COD,Zone 1,Delivered,44.77
+100930,2024-08-02,587,UPI,Zone 3,Delivered,78.74
+100931,2025-02-06,569,Credit Card,Zone 2,Processing,91.68
+100932,2024-10-21,1195,Credit Card,Zone 4,Delivered,117.31
+100933,2025-07-05,495,Credit Card,Zone 3,Delivered,81.33
+100934,2024-02-16,1184,Net Banking,Zone 3,Delivered,103.95
+100935,2025-07-25,266,UPI,Zone 3,Delivered,110.2
+100936,2025-05-04,140,UPI,Zone 2,Delivered,78.01
+100937,2024-12-08,1170,UPI,Zone 5,Delivered,95.96
+100938,2025-05-08,48,COD,Zone 1,Delivered,84.91
+100939,2025-09-26,651,UPI,Zone 5,Delivered,97.94
+100940,2024-04-15,489,Net Banking,Zone 2,Cancelled,74.42
+100941,2025-11-12,775,Debit Card,Zone 5,Delivered,149.64
+100942,2025-08-17,272,Debit Card,Zone 3,Delivered,64.25
+100943,2024-11-09,861,UPI,Zone 2,Delivered,99.91
+100944,2025-04-25,744,UPI,Zone 1,Delivered,59.96
+100945,2025-11-20,841,Debit Card,Zone 2,Delivered,97.53
+100946,2025-08-04,244,UPI,Zone 2,Delivered,80.51
+100947,2024-02-25,1098,UPI,Zone 5,Delivered,113.36
+100948,2024-07-25,929,Credit Card,Zone 1,Processing,75.93
+100949,2025-04-21,788,Debit Card,Zone 1,Delivered,79.91
+100950,2024-07-18,146,UPI,Zone 5,Delivered,90.4
+100951,2024-08-11,1108,UPI,Zone 3,Delivered,78.16
+100952,2024-06-25,931,UPI,Zone 2,Cancelled,43.16
+100953,2024-05-22,74,UPI,Zone 3,Delivered,87.38
+100954,2024-03-02,400,UPI,Zone 3,Delivered,96.84
+100955,2025-03-26,1072,Credit Card,Zone 4,Delivered,130.19
+100956,2025-12-01,74,Credit Card,Zone 1,Delivered,71.95
+100957,2025-02-15,1185,COD,Zone 1,Delivered,35.11
+100958,2025-04-14,549,Debit Card,Zone 1,Delivered,43.56
+100959,2025-10-28,609,COD,Zone 4,Delivered,78.06
+100960,2024-08-28,21,UPI,Zone 5,Delivered,68.4
+100961,2025-12-14,194,COD,Zone 1,Delivered,46.22
+100962,2024-02-16,115,Credit Card,Zone 1,Delivered,80.43
+100963,2024-02-21,377,Credit Card,Zone 1,Processing,68.61
+100964,2024-09-05,589,COD,Zone 4,Delivered,79.13
+100965,2025-09-30,979,Credit Card,Zone 2,Delivered,89.74
+100966,2025-12-06,994,UPI,Zone 3,Processing,113.82
+100967,2025-05-01,283,Net Banking,Zone 4,Delivered,95.25
+100968,2025-05-27,645,UPI,Zone 2,Delivered,81.59
+100969,2025-07-28,1003,COD,Zone 3,Delivered,80.85
+100970,2024-02-25,676,Credit Card,Zone 2,Delivered,90.65
+100971,2025-09-28,1105,Credit Card,Zone 3,Delivered,83.51
+100972,2025-01-24,573,UPI,Zone 2,Delivered,44.26
+100973,2025-06-04,64,Debit Card,Zone 3,Delivered,115.84
+100974,2024-07-04,13,COD,Zone 3,Delivered,111.56
+100975,2025-08-05,992,Net Banking,Zone 1,Cancelled,77.13
+100976,2025-11-10,994,Debit Card,Zone 5,Delivered,123.5
+100977,2024-06-29,895,Credit Card,Zone 1,Delivered,79.89
+100978,2024-03-07,211,UPI,Zone 1,Delivered,61.06
+100979,2025-11-03,668,COD,Zone 2,Delivered,76.06
+100980,2024-08-28,484,UPI,Zone 3,Delivered,53.3
+100981,2024-08-03,1087,COD,Zone 4,Delivered,94.03
+100982,2024-08-16,947,Debit Card,Zone 3,Delivered,75.36
+100983,2025-05-23,1167,Credit Card,Zone 1,Delivered,48.13
+100984,2025-07-09,596,UPI,Zone 3,Delivered,115.77
+100985,2025-06-27,273,Net Banking,Zone 5,Delivered,157.09
+100986,2024-11-17,771,Credit Card,Zone 4,Delivered,90.74
+100987,2025-04-01,563,Debit Card,Zone 2,Delivered,61.59
+100988,2025-04-12,324,Debit Card,Zone 2,Delivered,88.41
+100989,2024-07-05,777,Net Banking,Zone 3,Delivered,62.8
+100990,2025-06-06,845,Net Banking,Zone 1,Delivered,64.07
+100991,2025-06-18,11,Credit Card,Zone 4,Delivered,87.25
+100992,2025-12-30,856,Debit Card,Zone 5,Delivered,75.86
+100993,2025-02-04,606,Net Banking,Zone 2,Delivered,98.71
+100994,2025-02-04,806,Credit Card,Zone 4,Delivered,88.83
+100995,2025-01-19,1011,Debit Card,Zone 1,Delivered,61.76
+100996,2024-01-14,646,Debit Card,Zone 1,Processing,52.49
+100997,2025-04-18,980,Credit Card,Zone 1,Cancelled,36.39
+100998,2024-07-07,158,UPI,Zone 2,Delivered,87.82
+100999,2025-07-26,791,Credit Card,Zone 4,Delivered,108.51
+101000,2024-01-13,327,Net Banking,Zone 2,Delivered,90.38
+101001,2024-04-27,639,UPI,Zone 1,Delivered,48.92
+101002,2024-01-13,1025,Debit Card,Zone 4,Delivered,134.8
+101003,2024-12-29,666,UPI,Zone 4,Delivered,98.15
+101004,2025-01-17,549,Debit Card,Zone 1,Delivered,76.36
+101005,2024-02-28,136,UPI,Zone 2,Delivered,101.93
+101006,2025-08-12,810,Debit Card,Zone 2,Delivered,51.24
+101007,2025-11-16,917,Credit Card,Zone 4,Processing,84.56
+101008,2025-04-06,62,Credit Card,Zone 1,Cancelled,83.0
+101009,2025-02-27,260,Net Banking,Zone 5,Delivered,154.94
+101010,2025-04-10,111,UPI,Zone 1,Delivered,65.01
+101011,2024-03-20,791,Credit Card,Zone 2,Processing,51.64
+101012,2024-06-03,333,UPI,Zone 3,Delivered,93.46
+101013,2025-10-16,997,Credit Card,Zone 1,Delivered,43.77
+101014,2024-10-11,908,Credit Card,Zone 1,Delivered,76.39
+101015,2024-05-19,763,Credit Card,Zone 3,Delivered,76.62
+101016,2024-01-21,32,Net Banking,Zone 3,Delivered,106.6
+101017,2025-10-21,976,UPI,Zone 1,Delivered,53.43
+101018,2025-08-03,426,Debit Card,Zone 1,Delivered,58.84
+101019,2024-06-12,64,Credit Card,Zone 1,Delivered,44.46
+101020,2025-03-08,974,COD,Zone 2,Delivered,55.01
+101021,2025-09-23,50,Credit Card,Zone 4,Delivered,82.58
+101022,2024-05-16,609,Credit Card,Zone 4,Delivered,118.76
+101023,2025-02-05,22,UPI,Zone 2,Delivered,75.15
+101024,2025-02-02,666,Credit Card,Zone 1,Delivered,48.4
+101025,2024-07-13,96,COD,Zone 4,Delivered,126.08
+101026,2024-05-31,482,UPI,Zone 4,Delivered,61.7
+101027,2024-07-15,508,Net Banking,Zone 2,Delivered,68.96
+101028,2024-03-11,512,UPI,Zone 4,Delivered,74.39
+101029,2024-05-22,392,COD,Zone 5,Delivered,76.18
+101030,2025-12-03,826,UPI,Zone 2,Delivered,76.41
+101031,2025-07-09,29,Net Banking,Zone 3,Delivered,53.3
+101032,2024-02-15,443,Credit Card,Zone 3,Processing,93.83
+101033,2024-01-04,385,COD,Zone 1,Delivered,72.44
+101034,2025-09-24,323,Credit Card,Zone 1,Processing,57.89
+101035,2024-10-03,1199,UPI,Zone 1,Cancelled,43.15
+101036,2024-08-19,179,Net Banking,Zone 5,Delivered,117.48
+101037,2024-11-29,175,Debit Card,Zone 1,Delivered,73.6
+101038,2025-04-04,1107,UPI,Zone 2,Delivered,47.49
+101039,2025-11-24,985,Net Banking,Zone 5,Cancelled,123.95
+101040,2025-10-19,941,Credit Card,Zone 1,Cancelled,62.88
+101041,2024-08-18,311,Credit Card,Zone 1,Delivered,80.59
+101042,2025-08-29,832,UPI,Zone 1,Delivered,56.86
+101043,2024-01-21,127,COD,Zone 2,Delivered,62.68
+101044,2024-03-07,3,UPI,Zone 3,Delivered,104.5
+101045,2025-10-23,386,Debit Card,Zone 3,Delivered,65.2
+101046,2025-09-19,1068,Credit Card,Zone 3,Delivered,101.01
+101047,2025-12-27,243,Credit Card,Zone 2,Delivered,99.36
+101048,2024-06-04,639,UPI,Zone 5,Delivered,137.5
+101049,2024-02-10,127,Credit Card,Zone 4,Delivered,62.03
+101050,2024-04-18,776,UPI,Zone 5,Delivered,128.13
+101051,2024-07-03,232,Credit Card,Zone 1,Delivered,68.97
+101052,2024-07-15,724,Debit Card,Zone 2,Delivered,51.39
+101053,2024-05-16,495,Debit Card,Zone 2,Cancelled,85.71
+101054,2025-07-10,481,COD,Zone 2,Cancelled,99.55
+101055,2025-09-21,445,UPI,Zone 3,Delivered,98.9
+101056,2025-09-20,1102,Net Banking,Zone 4,Delivered,87.63
+101057,2025-04-05,284,UPI,Zone 1,Delivered,41.51
+101058,2025-04-17,1042,Debit Card,Zone 5,Delivered,102.23
+101059,2025-06-03,239,Debit Card,Zone 3,Delivered,117.92
+101060,2024-05-12,523,Credit Card,Zone 1,Delivered,74.39
+101061,2025-08-22,550,Credit Card,Zone 3,Delivered,92.1
+101062,2024-07-30,694,COD,Zone 2,Delivered,55.61
+101063,2025-02-16,1032,UPI,Zone 4,Delivered,137.36
+101064,2025-12-20,903,Credit Card,Zone 4,Delivered,83.15
+101065,2024-09-01,512,Credit Card,Zone 1,Delivered,82.32
+101066,2024-09-29,770,UPI,Zone 5,Processing,104.99
+101067,2024-11-25,1116,COD,Zone 4,Delivered,126.45
+101068,2025-11-25,1179,UPI,Zone 5,Delivered,99.89
+101069,2024-05-21,592,Net Banking,Zone 3,Delivered,86.15
+101070,2024-10-13,630,UPI,Zone 3,Delivered,94.6
+101071,2025-10-30,954,UPI,Zone 1,Processing,41.06
+101072,2025-06-22,394,Net Banking,Zone 1,Delivered,75.45
+101073,2025-08-31,840,COD,Zone 3,Delivered,116.36
+101074,2025-06-22,603,Credit Card,Zone 2,Delivered,82.54
+101075,2024-07-03,741,COD,Zone 4,Delivered,65.78
+101076,2024-09-26,374,Debit Card,Zone 4,Delivered,58.41
+101077,2024-01-30,914,Debit Card,Zone 4,Delivered,82.33
+101078,2025-01-21,908,Credit Card,Zone 1,Delivered,43.97
+101079,2024-02-03,122,UPI,Zone 4,Delivered,139.94
+101080,2025-04-18,915,COD,Zone 2,Delivered,99.16
+101081,2025-10-04,986,Credit Card,Zone 2,Delivered,74.32
+101082,2024-12-01,1179,Net Banking,Zone 2,Processing,43.09
+101083,2025-04-26,760,Credit Card,Zone 4,Cancelled,59.61
+101084,2025-02-21,777,UPI,Zone 3,Delivered,95.77
+101085,2025-01-18,427,Credit Card,Zone 1,Delivered,74.33
+101086,2024-01-17,553,COD,Zone 3,Delivered,61.01
+101087,2025-07-13,268,COD,Zone 3,Delivered,110.49
+101088,2024-06-19,601,COD,Zone 3,Delivered,60.33
+101089,2025-06-21,322,Credit Card,Zone 3,Delivered,106.44
+101090,2024-08-02,746,Credit Card,Zone 1,Delivered,50.33
+101091,2024-02-21,1151,UPI,Zone 5,Delivered,117.24
+101092,2024-09-28,818,COD,Zone 4,Delivered,110.97
+101093,2025-05-27,769,UPI,Zone 4,Delivered,67.54
+101094,2024-01-29,1101,COD,Zone 3,Delivered,110.43
+101095,2025-08-19,767,UPI,Zone 1,Delivered,65.38
+101096,2024-04-21,515,Debit Card,Zone 1,Delivered,83.29
+101097,2024-02-05,1052,Debit Card,Zone 5,Cancelled,129.65
+101098,2025-08-29,904,UPI,Zone 2,Delivered,93.24
+101099,2024-05-23,702,Net Banking,Zone 5,Delivered,99.29
+101100,2025-01-03,504,Credit Card,Zone 5,Delivered,103.6
+101101,2025-01-16,716,COD,Zone 3,Delivered,73.09
+101102,2025-01-03,490,COD,Zone 1,Delivered,61.91
+101103,2024-07-03,1114,COD,Zone 5,Delivered,96.49
+101104,2024-11-18,503,COD,Zone 3,Delivered,83.45
+101105,2025-12-27,89,UPI,Zone 2,Delivered,101.13
+101106,2024-12-20,250,Credit Card,Zone 1,Delivered,35.29
+101107,2024-09-26,1167,Credit Card,Zone 1,Delivered,62.93
+101108,2025-05-16,551,UPI,Zone 3,Delivered,74.83
+101109,2024-09-13,726,Credit Card,Zone 3,Delivered,87.7
+101110,2024-04-14,1134,Debit Card,Zone 5,Delivered,108.14
+101111,2025-11-15,386,UPI,Zone 1,Cancelled,36.24
+101112,2025-08-07,141,Debit Card,Zone 1,Delivered,77.37
+101113,2024-06-17,346,Debit Card,Zone 4,Delivered,124.59
+101114,2025-01-03,657,Net Banking,Zone 1,Delivered,53.8
+101115,2024-01-24,697,Credit Card,Zone 1,Delivered,76.98
+101116,2024-07-23,802,COD,Zone 1,Delivered,54.51
+101117,2025-02-15,987,Credit Card,Zone 2,Cancelled,57.38
+101118,2025-12-10,635,Debit Card,Zone 3,Cancelled,116.02
+101119,2025-03-04,1136,COD,Zone 2,Delivered,62.91
+101120,2025-08-14,18,COD,Zone 1,Delivered,36.07
+101121,2025-03-30,287,UPI,Zone 3,Delivered,68.08
+101122,2024-06-11,21,Credit Card,Zone 4,Delivered,81.98
+101123,2025-05-28,123,UPI,Zone 2,Delivered,61.47
+101124,2025-09-27,553,UPI,Zone 1,Cancelled,37.91
+101125,2025-09-24,979,Net Banking,Zone 1,Delivered,36.8
+101126,2025-02-15,149,COD,Zone 2,Delivered,67.36
+101127,2025-12-21,884,Credit Card,Zone 3,Delivered,91.52
+101128,2024-02-10,274,Credit Card,Zone 2,Delivered,99.86
+101129,2024-11-27,906,COD,Zone 4,Cancelled,97.41
+101130,2024-07-14,1010,UPI,Zone 5,Delivered,91.41
+101131,2025-05-22,1063,Credit Card,Zone 3,Delivered,53.61
+101132,2024-10-21,134,Credit Card,Zone 5,Processing,117.78
+101133,2024-03-22,66,UPI,Zone 5,Delivered,124.82
+101134,2025-07-11,637,Net Banking,Zone 2,Delivered,46.21
+101135,2024-01-05,423,COD,Zone 3,Delivered,101.01
+101136,2025-02-04,331,COD,Zone 2,Processing,96.72
+101137,2025-03-02,180,COD,Zone 5,Delivered,107.42
+101138,2025-02-22,834,Credit Card,Zone 4,Delivered,126.48
+101139,2025-10-23,727,Debit Card,Zone 2,Delivered,69.62
+101140,2025-04-10,222,UPI,Zone 5,Delivered,130.96
+101141,2025-03-02,624,COD,Zone 1,Processing,41.89
+101142,2025-03-30,795,Net Banking,Zone 4,Delivered,104.49
+101143,2025-05-28,724,Debit Card,Zone 3,Delivered,79.73
+101144,2025-05-08,917,Debit Card,Zone 2,Cancelled,57.1
+101145,2024-10-07,422,Debit Card,Zone 3,Cancelled,74.16
+101146,2024-02-19,107,Credit Card,Zone 1,Delivered,76.37
+101147,2024-11-22,241,Debit Card,Zone 5,Cancelled,139.17
+101148,2024-03-20,559,UPI,Zone 1,Delivered,43.16
+101149,2024-05-30,441,UPI,Zone 1,Delivered,56.01
+101150,2024-10-29,1065,Debit Card,Zone 5,Delivered,137.09
+101151,2024-02-26,958,COD,Zone 2,Delivered,100.64
+101152,2024-04-11,707,UPI,Zone 5,Delivered,71.7
+101153,2025-01-25,597,COD,Zone 2,Delivered,80.29
+101154,2025-05-09,341,Credit Card,Zone 3,Processing,98.04
+101155,2024-02-15,575,Debit Card,Zone 4,Delivered,60.31
+101156,2024-04-08,1034,Credit Card,Zone 3,Delivered,119.96
+101157,2024-10-02,1193,Net Banking,Zone 2,Delivered,79.0
+101158,2025-01-28,479,UPI,Zone 2,Delivered,49.02
+101159,2025-09-15,818,Debit Card,Zone 1,Processing,61.69
+101160,2024-03-19,937,COD,Zone 2,Delivered,83.95
+101161,2024-10-14,611,Credit Card,Zone 1,Delivered,83.25
+101162,2025-07-23,565,COD,Zone 1,Delivered,64.55
+101163,2024-01-10,843,COD,Zone 1,Delivered,74.66
+101164,2024-03-10,831,Debit Card,Zone 1,Delivered,69.95
+101165,2024-12-27,504,UPI,Zone 1,Delivered,41.96
+101166,2024-05-10,30,UPI,Zone 1,Delivered,59.35
+101167,2024-10-16,1087,COD,Zone 4,Delivered,140.83
+101168,2025-03-16,421,COD,Zone 4,Delivered,115.05
+101169,2024-12-19,989,COD,Zone 3,Delivered,53.71
+101170,2025-01-26,797,Credit Card,Zone 3,Delivered,109.84
+101171,2024-06-27,949,Credit Card,Zone 1,Delivered,47.18
+101172,2024-01-17,697,Debit Card,Zone 4,Delivered,76.41
+101173,2024-05-05,1113,UPI,Zone 1,Delivered,58.44
+101174,2025-01-23,1131,UPI,Zone 2,Delivered,100.36
+101175,2025-07-05,1059,Net Banking,Zone 3,Processing,62.39
+101176,2025-09-27,4,Debit Card,Zone 1,Delivered,58.48
+101177,2024-07-27,927,Credit Card,Zone 1,Delivered,46.62
+101178,2025-04-08,908,UPI,Zone 3,Delivered,119.34
+101179,2025-03-27,184,Credit Card,Zone 4,Delivered,61.98
+101180,2024-08-20,1026,Credit Card,Zone 1,Delivered,73.34
+101181,2024-10-02,860,Debit Card,Zone 1,Delivered,49.56
+101182,2025-07-06,544,UPI,Zone 1,Delivered,42.05
+101183,2024-05-10,869,Credit Card,Zone 1,Delivered,60.97
+101184,2025-09-09,924,Credit Card,Zone 2,Delivered,60.47
+101185,2025-08-09,652,UPI,Zone 2,Delivered,64.02
+101186,2024-08-25,774,UPI,Zone 3,Delivered,64.37
+101187,2025-08-08,372,Credit Card,Zone 1,Delivered,55.81
+101188,2024-04-15,1003,Debit Card,Zone 3,Delivered,57.28
+101189,2025-05-23,158,Credit Card,Zone 2,Delivered,64.69
+101190,2024-02-18,586,Debit Card,Zone 2,Delivered,68.76
+101191,2024-03-24,250,Credit Card,Zone 1,Delivered,74.16
+101192,2024-10-14,92,Debit Card,Zone 1,Delivered,36.27
+101193,2024-03-10,382,UPI,Zone 1,Delivered,68.23
+101194,2025-02-10,864,Credit Card,Zone 2,Delivered,88.16
+101195,2025-01-10,368,Credit Card,Zone 2,Delivered,96.3
+101196,2025-09-23,918,Net Banking,Zone 5,Delivered,102.01
+101197,2024-09-29,516,Credit Card,Zone 2,Delivered,49.89
+101198,2024-03-22,942,Net Banking,Zone 1,Delivered,79.53
+101199,2025-12-13,616,Credit Card,Zone 3,Delivered,60.77
+101200,2025-01-16,1146,UPI,Zone 1,Delivered,57.86
+101201,2025-05-04,385,Debit Card,Zone 5,Delivered,116.11
+101202,2024-07-07,626,UPI,Zone 1,Delivered,71.45
+101203,2024-03-19,389,Credit Card,Zone 1,Delivered,59.0
+101204,2024-02-20,592,Credit Card,Zone 2,Delivered,53.23
+101205,2025-05-31,827,Credit Card,Zone 4,Delivered,101.56
+101206,2024-08-29,1026,COD,Zone 4,Delivered,86.4
+101207,2025-07-30,688,UPI,Zone 1,Delivered,66.49
+101208,2024-02-11,565,UPI,Zone 1,Processing,58.21
+101209,2025-12-17,822,COD,Zone 4,Delivered,134.19
+101210,2025-08-24,8,UPI,Zone 4,Delivered,117.75
+101211,2025-12-04,1172,Credit Card,Zone 2,Delivered,63.61
+101212,2025-08-07,1108,Credit Card,Zone 5,Processing,101.97
+101213,2025-08-08,900,Credit Card,Zone 5,Delivered,158.65
+101214,2025-08-31,1074,UPI,Zone 5,Delivered,123.88
+101215,2025-09-27,1095,COD,Zone 2,Delivered,101.32
+101216,2024-11-09,206,UPI,Zone 1,Delivered,82.33
+101217,2024-10-27,111,COD,Zone 4,Delivered,112.06
+101218,2025-07-11,407,Net Banking,Zone 4,Cancelled,74.53
+101219,2025-03-20,539,Debit Card,Zone 1,Delivered,37.65
+101220,2024-11-06,1190,UPI,Zone 1,Delivered,51.7
+101221,2024-12-15,426,UPI,Zone 3,Delivered,100.1
+101222,2024-08-08,27,UPI,Zone 5,Delivered,158.14
+101223,2025-04-26,23,UPI,Zone 4,Delivered,70.79
+101224,2024-09-15,858,Debit Card,Zone 2,Delivered,99.66
+101225,2025-02-05,925,UPI,Zone 1,Delivered,54.09
+101226,2024-02-17,73,Debit Card,Zone 1,Delivered,58.04
+101227,2025-08-21,761,UPI,Zone 4,Delivered,105.86
+101228,2024-04-10,83,Net Banking,Zone 2,Delivered,66.23
+101229,2025-08-21,976,Debit Card,Zone 1,Delivered,65.03
+101230,2025-01-03,153,Credit Card,Zone 2,Cancelled,62.67
+101231,2024-03-07,302,Debit Card,Zone 4,Delivered,135.86
+101232,2025-12-23,977,Credit Card,Zone 5,Delivered,135.12
+101233,2025-11-24,640,UPI,Zone 3,Delivered,104.38
+101234,2024-07-21,546,COD,Zone 4,Delivered,100.88
+101235,2025-09-07,1184,COD,Zone 1,Delivered,79.54
+101236,2025-05-09,1134,Credit Card,Zone 2,Delivered,53.07
+101237,2024-10-26,787,Credit Card,Zone 2,Delivered,48.05
+101238,2025-12-21,381,Credit Card,Zone 4,Processing,131.19
+101239,2024-07-26,853,UPI,Zone 4,Delivered,99.63
+101240,2025-09-12,16,UPI,Zone 4,Delivered,139.77
+101241,2024-02-26,455,COD,Zone 4,Delivered,136.87
+101242,2025-01-13,721,Credit Card,Zone 4,Delivered,59.91
+101243,2024-07-30,369,UPI,Zone 2,Delivered,63.98
+101244,2025-08-28,715,Debit Card,Zone 5,Delivered,136.57
+101245,2024-11-15,1082,COD,Zone 2,Delivered,63.44
+101246,2025-12-03,443,UPI,Zone 1,Delivered,78.95
+101247,2024-01-28,706,Credit Card,Zone 2,Delivered,66.03
+101248,2024-05-29,724,Debit Card,Zone 4,Delivered,140.44
+101249,2025-02-15,593,UPI,Zone 3,Delivered,102.86
+101250,2025-11-23,496,UPI,Zone 2,Delivered,80.61
+101251,2025-01-10,46,UPI,Zone 2,Delivered,46.93
+101252,2025-06-24,886,Credit Card,Zone 3,Delivered,120.99
+101253,2025-02-24,199,COD,Zone 2,Delivered,103.38
+101254,2025-10-04,267,UPI,Zone 2,Delivered,59.43
+101255,2024-10-23,1193,UPI,Zone 2,Delivered,57.28
+101256,2025-10-07,459,UPI,Zone 2,Delivered,102.05
+101257,2025-09-03,90,UPI,Zone 1,Delivered,56.49
+101258,2025-11-19,1059,UPI,Zone 2,Delivered,58.96
+101259,2025-03-21,527,UPI,Zone 1,Delivered,35.26
+101260,2025-06-19,672,COD,Zone 3,Delivered,81.72
+101261,2025-08-29,370,UPI,Zone 1,Delivered,42.64
+101262,2025-09-10,952,Credit Card,Zone 5,Delivered,90.98
+101263,2025-10-10,315,Credit Card,Zone 3,Delivered,106.78
+101264,2025-03-22,854,Credit Card,Zone 2,Cancelled,80.32
+101265,2025-11-28,30,Net Banking,Zone 1,Delivered,66.66
+101266,2024-02-06,241,COD,Zone 3,Delivered,88.16
+101267,2024-05-25,708,Net Banking,Zone 2,Delivered,43.34
+101268,2024-03-08,971,Debit Card,Zone 1,Delivered,82.6
+101269,2025-04-25,693,UPI,Zone 2,Delivered,43.11
+101270,2024-10-19,1026,Net Banking,Zone 5,Delivered,101.61
+101271,2024-10-28,590,COD,Zone 2,Delivered,53.34
+101272,2024-09-27,7,Net Banking,Zone 3,Delivered,110.92
+101273,2024-12-02,751,Net Banking,Zone 3,Delivered,74.2
+101274,2025-10-22,843,Credit Card,Zone 4,Delivered,61.9
+101275,2025-04-05,264,COD,Zone 3,Delivered,66.02
+101276,2025-02-28,633,COD,Zone 2,Delivered,78.78
+101277,2025-07-12,840,UPI,Zone 5,Delivered,124.23
+101278,2025-12-15,823,Credit Card,Zone 4,Processing,62.76
+101279,2025-07-17,821,Debit Card,Zone 1,Delivered,76.46
+101280,2024-10-20,563,UPI,Zone 4,Delivered,131.4
+101281,2024-11-11,570,UPI,Zone 3,Cancelled,121.04
+101282,2025-10-22,486,UPI,Zone 2,Delivered,84.76
+101283,2025-09-21,198,Credit Card,Zone 5,Cancelled,158.23
+101284,2024-07-02,297,Credit Card,Zone 5,Delivered,112.77
+101285,2024-02-15,443,COD,Zone 3,Delivered,63.04
+101286,2024-10-21,1178,UPI,Zone 4,Delivered,58.87
+101287,2025-08-01,901,UPI,Zone 3,Delivered,121.86
+101288,2024-01-19,8,COD,Zone 4,Delivered,141.03
+101289,2025-07-08,672,Debit Card,Zone 1,Delivered,78.52
+101290,2024-03-10,819,Credit Card,Zone 3,Delivered,76.05
+101291,2025-03-03,725,UPI,Zone 4,Delivered,103.47
+101292,2024-05-01,110,UPI,Zone 4,Delivered,113.49
+101293,2024-02-19,985,UPI,Zone 2,Delivered,102.86
+101294,2024-05-06,320,UPI,Zone 1,Delivered,65.38
+101295,2025-08-30,969,COD,Zone 1,Processing,50.77
+101296,2024-06-02,618,UPI,Zone 5,Delivered,107.66
+101297,2024-04-28,862,Credit Card,Zone 4,Delivered,105.71
+101298,2025-09-11,256,UPI,Zone 2,Delivered,85.89
+101299,2024-11-21,1022,Debit Card,Zone 4,Delivered,76.78
+101300,2024-06-22,1031,Credit Card,Zone 3,Cancelled,53.76
+101301,2024-02-27,491,UPI,Zone 2,Delivered,52.74
+101302,2024-01-30,98,Credit Card,Zone 2,Delivered,82.56
+101303,2024-02-24,1196,UPI,Zone 3,Delivered,121.27
+101304,2024-04-20,1130,Debit Card,Zone 1,Delivered,39.72
+101305,2024-03-22,161,UPI,Zone 4,Delivered,63.74
+101306,2024-12-03,1003,UPI,Zone 1,Delivered,51.73
+101307,2024-10-17,406,UPI,Zone 5,Delivered,106.99
+101308,2024-02-22,250,Credit Card,Zone 3,Delivered,118.88
+101309,2025-03-03,477,COD,Zone 3,Delivered,55.19
+101310,2024-09-30,316,Credit Card,Zone 1,Delivered,81.24
+101311,2025-08-03,474,COD,Zone 5,Delivered,141.36
+101312,2024-05-28,522,COD,Zone 4,Delivered,135.14
+101313,2025-06-27,892,Net Banking,Zone 2,Processing,64.87
+101314,2024-02-14,410,COD,Zone 4,Delivered,79.76
+101315,2024-12-13,1121,Debit Card,Zone 1,Delivered,38.3
+101316,2025-05-04,564,COD,Zone 3,Delivered,71.07
+101317,2025-10-15,53,COD,Zone 1,Delivered,48.85
+101318,2025-08-14,946,Debit Card,Zone 2,Delivered,72.27
+101319,2024-05-20,411,Debit Card,Zone 4,Delivered,108.58
+101320,2024-12-12,1185,Credit Card,Zone 3,Delivered,56.47
+101321,2024-10-07,855,COD,Zone 2,Delivered,51.42
+101322,2025-06-12,88,Credit Card,Zone 4,Delivered,100.91
+101323,2025-10-11,1176,Net Banking,Zone 5,Delivered,117.09
+101324,2025-08-04,919,Debit Card,Zone 1,Delivered,65.88
+101325,2025-08-25,728,UPI,Zone 3,Delivered,65.93
+101326,2024-10-19,780,Credit Card,Zone 5,Delivered,71.89
+101327,2025-06-24,341,UPI,Zone 2,Delivered,79.39
+101328,2024-04-15,1045,UPI,Zone 5,Delivered,154.76
+101329,2024-03-13,643,COD,Zone 1,Delivered,67.31
+101330,2025-12-09,394,Credit Card,Zone 4,Delivered,61.26
+101331,2025-09-23,1095,COD,Zone 3,Delivered,72.45
+101332,2024-05-20,1187,Credit Card,Zone 3,Delivered,90.08
+101333,2024-08-08,63,UPI,Zone 4,Delivered,116.09
+101334,2025-09-13,626,Credit Card,Zone 2,Delivered,45.6
+101335,2024-10-08,363,UPI,Zone 3,Delivered,54.34
+101336,2024-02-12,1093,UPI,Zone 4,Delivered,101.25
+101337,2025-04-04,851,UPI,Zone 1,Delivered,35.69
+101338,2025-02-11,929,UPI,Zone 2,Delivered,67.37
+101339,2024-03-07,349,Net Banking,Zone 3,Delivered,71.0
+101340,2024-04-03,152,UPI,Zone 2,Cancelled,44.49
+101341,2025-05-22,1100,UPI,Zone 2,Delivered,51.58
+101342,2024-04-07,70,UPI,Zone 4,Delivered,121.21
+101343,2024-01-16,893,Credit Card,Zone 4,Delivered,91.17
+101344,2025-10-27,213,UPI,Zone 4,Delivered,110.49
+101345,2024-01-28,279,Debit Card,Zone 1,Delivered,54.41
+101346,2024-01-11,487,Credit Card,Zone 3,Delivered,77.89
+101347,2024-05-03,983,COD,Zone 2,Delivered,60.95
+101348,2024-04-13,666,Credit Card,Zone 5,Delivered,97.12
+101349,2025-12-23,426,Net Banking,Zone 2,Delivered,75.78
+101350,2024-07-19,371,COD,Zone 1,Delivered,58.52
+101351,2024-03-01,1133,UPI,Zone 1,Delivered,39.79
+101352,2024-07-31,587,Net Banking,Zone 1,Delivered,40.94
+101353,2024-03-16,1025,Credit Card,Zone 1,Cancelled,75.77
+101354,2025-10-07,395,Credit Card,Zone 1,Delivered,47.76
+101355,2024-11-06,239,UPI,Zone 1,Delivered,58.43
+101356,2024-02-25,773,Credit Card,Zone 2,Cancelled,84.82
+101357,2025-11-13,111,COD,Zone 4,Delivered,135.16
+101358,2024-05-16,607,Credit Card,Zone 5,Delivered,106.59
+101359,2025-12-13,129,UPI,Zone 4,Delivered,110.05
+101360,2024-01-12,660,Debit Card,Zone 3,Delivered,53.46
+101361,2025-03-18,18,COD,Zone 4,Delivered,71.35
+101362,2024-03-09,801,Credit Card,Zone 3,Delivered,73.26
+101363,2025-07-01,28,Credit Card,Zone 4,Delivered,122.17
+101364,2025-05-31,704,UPI,Zone 1,Delivered,39.5
+101365,2024-07-17,894,Debit Card,Zone 5,Delivered,67.02
+101366,2024-11-21,647,UPI,Zone 3,Delivered,53.21
+101367,2025-02-03,506,UPI,Zone 5,Cancelled,96.64
+101368,2025-04-23,105,Credit Card,Zone 2,Delivered,63.46
+101369,2025-12-01,89,COD,Zone 2,Delivered,63.16
+101370,2025-11-16,455,UPI,Zone 2,Delivered,82.08
+101371,2025-03-19,947,UPI,Zone 5,Delivered,135.27
+101372,2024-01-04,796,Credit Card,Zone 2,Delivered,102.14
+101373,2025-04-23,124,UPI,Zone 3,Delivered,74.16
+101374,2024-05-04,580,Net Banking,Zone 5,Delivered,132.62
+101375,2025-05-23,393,UPI,Zone 5,Delivered,147.95
+101376,2025-02-02,167,Credit Card,Zone 3,Delivered,96.46
+101377,2025-10-25,433,COD,Zone 2,Delivered,65.26
+101378,2024-08-05,733,Credit Card,Zone 2,Delivered,54.18
+101379,2024-10-04,841,COD,Zone 1,Delivered,57.84
+101380,2025-11-25,4,Credit Card,Zone 4,Delivered,114.43
+101381,2024-03-21,470,COD,Zone 4,Delivered,98.42
+101382,2025-10-24,965,UPI,Zone 3,Delivered,66.15
+101383,2025-01-24,658,UPI,Zone 1,Delivered,61.8
+101384,2025-04-13,901,UPI,Zone 1,Delivered,56.2
+101385,2024-08-02,55,Net Banking,Zone 2,Delivered,73.95
+101386,2024-10-10,224,Debit Card,Zone 3,Delivered,99.35
+101387,2025-01-24,1192,UPI,Zone 3,Delivered,50.96
+101388,2025-07-25,1022,Net Banking,Zone 3,Delivered,61.78
+101389,2025-10-14,132,COD,Zone 2,Delivered,101.6
+101390,2024-11-17,23,UPI,Zone 3,Delivered,62.97
+101391,2025-03-27,25,COD,Zone 1,Delivered,76.84
+101392,2025-02-24,518,UPI,Zone 2,Delivered,85.21
+101393,2025-03-18,833,UPI,Zone 4,Delivered,112.92
+101394,2024-02-27,549,Net Banking,Zone 3,Delivered,88.43
+101395,2025-11-17,571,COD,Zone 1,Delivered,45.27
+101396,2025-12-12,1100,UPI,Zone 3,Delivered,51.65
+101397,2025-08-16,251,UPI,Zone 2,Delivered,86.72
+101398,2025-12-13,426,UPI,Zone 4,Delivered,78.61
+101399,2025-02-13,691,Credit Card,Zone 5,Delivered,131.04
+101400,2025-03-09,1060,Net Banking,Zone 1,Delivered,60.5
+101401,2025-09-19,244,Credit Card,Zone 1,Delivered,76.15
+101402,2025-05-16,1142,Debit Card,Zone 3,Delivered,75.98
+101403,2025-08-27,18,COD,Zone 2,Delivered,46.4
+101404,2025-06-17,1006,UPI,Zone 2,Delivered,92.68
+101405,2025-10-26,527,Debit Card,Zone 5,Delivered,125.99
+101406,2025-07-16,986,COD,Zone 2,Delivered,94.44
+101407,2024-09-23,352,UPI,Zone 4,Delivered,92.37
+101408,2025-02-15,184,UPI,Zone 1,Delivered,52.25
+101409,2024-10-26,437,Credit Card,Zone 5,Delivered,89.77
+101410,2024-11-11,272,UPI,Zone 2,Cancelled,48.37
+101411,2024-02-02,707,UPI,Zone 3,Delivered,66.82
+101412,2025-12-13,526,Credit Card,Zone 2,Delivered,56.78
+101413,2025-03-22,608,UPI,Zone 1,Delivered,71.04
+101414,2025-03-30,1090,Debit Card,Zone 2,Delivered,86.79
+101415,2025-09-25,100,COD,Zone 5,Delivered,83.43
+101416,2024-04-29,1113,UPI,Zone 2,Delivered,93.22
+101417,2024-10-19,1089,COD,Zone 3,Delivered,73.79
+101418,2025-02-09,941,COD,Zone 4,Delivered,88.33
+101419,2025-09-25,413,COD,Zone 5,Delivered,126.54
+101420,2025-06-28,809,COD,Zone 1,Delivered,75.26
+101421,2024-01-19,978,Credit Card,Zone 4,Delivered,99.19
+101422,2024-10-13,359,Credit Card,Zone 2,Delivered,82.62
+101423,2025-06-18,751,COD,Zone 2,Delivered,86.76
+101424,2024-02-13,790,UPI,Zone 2,Delivered,47.44
+101425,2024-04-24,115,Net Banking,Zone 5,Processing,111.36
+101426,2025-11-07,415,COD,Zone 3,Delivered,119.43
+101427,2024-02-03,100,Debit Card,Zone 1,Delivered,53.39
+101428,2025-01-13,683,UPI,Zone 4,Delivered,121.2
+101429,2025-04-17,1047,UPI,Zone 2,Delivered,73.93
+101430,2024-03-30,339,Credit Card,Zone 1,Delivered,80.45
+101431,2024-05-29,285,Debit Card,Zone 5,Delivered,158.08
+101432,2025-05-08,540,COD,Zone 3,Delivered,77.7
+101433,2025-01-03,839,Credit Card,Zone 3,Delivered,67.06
+101434,2024-10-18,301,COD,Zone 3,Delivered,120.21
+101435,2024-09-23,334,UPI,Zone 1,Delivered,45.99
+101436,2024-01-02,70,Net Banking,Zone 3,Delivered,51.73
+101437,2025-11-16,133,UPI,Zone 2,Delivered,43.8
+101438,2025-05-16,457,UPI,Zone 1,Delivered,57.72
+101439,2025-05-02,846,UPI,Zone 2,Delivered,99.32
+101440,2024-04-26,948,UPI,Zone 2,Processing,87.05
+101441,2024-06-28,1056,UPI,Zone 1,Delivered,56.13
+101442,2024-05-09,413,Debit Card,Zone 5,Delivered,107.68
+101443,2024-10-27,419,UPI,Zone 1,Delivered,64.08
+101444,2024-06-22,846,Debit Card,Zone 1,Cancelled,40.52
+101445,2025-07-30,762,COD,Zone 4,Delivered,102.08
+101446,2024-05-14,106,COD,Zone 2,Delivered,93.75
+101447,2024-11-01,809,COD,Zone 1,Delivered,44.1
+101448,2024-08-11,571,Credit Card,Zone 1,Delivered,37.95
+101449,2025-10-21,584,Debit Card,Zone 3,Delivered,122.26
+101450,2025-09-13,137,UPI,Zone 4,Delivered,66.08
+101451,2024-06-12,191,Net Banking,Zone 2,Delivered,55.38
+101452,2025-10-28,556,COD,Zone 1,Cancelled,70.5
+101453,2025-05-06,325,UPI,Zone 1,Delivered,46.01
+101454,2024-04-30,886,UPI,Zone 4,Delivered,138.35
+101455,2024-01-26,825,COD,Zone 1,Delivered,51.53
+101456,2024-04-04,1132,UPI,Zone 3,Delivered,53.24
+101457,2025-10-13,422,Net Banking,Zone 4,Delivered,88.89
+101458,2024-06-03,756,Credit Card,Zone 2,Delivered,63.07
+101459,2024-05-26,582,UPI,Zone 4,Delivered,96.0
+101460,2024-06-06,1084,UPI,Zone 4,Delivered,122.93
+101461,2025-07-16,1011,UPI,Zone 2,Delivered,65.77
+101462,2024-06-12,1193,UPI,Zone 1,Delivered,65.37
+101463,2025-04-06,858,Credit Card,Zone 2,Delivered,49.87
+101464,2024-06-05,80,UPI,Zone 5,Delivered,73.76
+101465,2025-02-02,275,COD,Zone 1,Delivered,37.3
+101466,2025-06-01,1156,UPI,Zone 1,Delivered,37.85
+101467,2024-04-07,1002,Debit Card,Zone 1,Delivered,83.41
+101468,2025-08-10,166,COD,Zone 3,Delivered,80.16
+101469,2025-01-01,49,UPI,Zone 4,Delivered,111.15
+101470,2024-03-13,746,Credit Card,Zone 2,Delivered,72.88
+101471,2024-12-18,109,UPI,Zone 2,Delivered,76.03
+101472,2025-09-28,881,Debit Card,Zone 1,Delivered,35.4
+101473,2024-09-07,929,Debit Card,Zone 2,Delivered,47.75
+101474,2025-07-05,1181,UPI,Zone 5,Delivered,93.33
+101475,2025-05-15,706,Credit Card,Zone 1,Delivered,70.11
+101476,2024-09-09,684,UPI,Zone 4,Delivered,93.86
+101477,2025-06-08,14,Credit Card,Zone 3,Delivered,69.87
+101478,2024-04-08,89,Net Banking,Zone 2,Delivered,45.66
+101479,2025-02-25,813,COD,Zone 1,Delivered,39.47
+101480,2024-04-25,481,Credit Card,Zone 1,Processing,50.09
+101481,2024-07-08,102,UPI,Zone 1,Delivered,66.94
+101482,2025-01-16,132,Credit Card,Zone 5,Delivered,117.62
+101483,2024-06-01,852,COD,Zone 5,Delivered,87.85
+101484,2025-12-24,942,COD,Zone 1,Processing,78.27
+101485,2024-10-03,163,Credit Card,Zone 3,Delivered,81.97
+101486,2025-02-06,132,UPI,Zone 1,Delivered,71.69
+101487,2025-08-19,635,Credit Card,Zone 2,Delivered,79.63
+101488,2025-02-15,204,Credit Card,Zone 1,Delivered,69.49
+101489,2025-05-16,1049,Credit Card,Zone 3,Delivered,75.05
+101490,2024-03-18,542,Debit Card,Zone 2,Delivered,92.48
+101491,2025-03-07,837,COD,Zone 4,Delivered,126.14
+101492,2025-08-09,130,UPI,Zone 4,Delivered,59.2
+101493,2024-12-15,308,Credit Card,Zone 4,Delivered,115.17
+101494,2024-04-05,42,UPI,Zone 4,Delivered,83.76
+101495,2025-04-08,1171,Net Banking,Zone 1,Cancelled,64.21
+101496,2025-01-29,798,Net Banking,Zone 2,Delivered,55.27
+101497,2024-10-12,1069,Credit Card,Zone 2,Delivered,95.21
+101498,2025-01-11,669,UPI,Zone 5,Delivered,111.74
+101499,2025-01-21,425,COD,Zone 1,Delivered,59.89
+101500,2024-01-12,483,Debit Card,Zone 2,Delivered,59.7
+101501,2025-12-10,555,COD,Zone 1,Delivered,61.84
+101502,2025-12-14,691,COD,Zone 2,Delivered,69.39
+101503,2024-04-21,424,Debit Card,Zone 2,Delivered,99.29
+101504,2025-05-21,51,Credit Card,Zone 1,Delivered,84.55
+101505,2025-09-01,1009,Debit Card,Zone 4,Delivered,117.66
+101506,2025-07-07,29,UPI,Zone 5,Delivered,67.52
+101507,2024-12-18,320,Debit Card,Zone 1,Delivered,40.62
+101508,2025-07-08,53,UPI,Zone 3,Delivered,59.19
+101509,2024-11-08,783,UPI,Zone 5,Delivered,135.87
+101510,2024-08-15,904,Credit Card,Zone 2,Delivered,85.72
+101511,2024-07-23,448,Credit Card,Zone 4,Delivered,140.1
+101512,2025-12-18,133,Credit Card,Zone 2,Delivered,69.58
+101513,2025-07-24,502,Credit Card,Zone 1,Cancelled,52.65
+101514,2024-05-06,1136,UPI,Zone 2,Delivered,53.64
+101515,2024-03-28,906,UPI,Zone 1,Delivered,41.53
+101516,2024-12-23,805,Credit Card,Zone 4,Delivered,82.7
+101517,2024-04-09,28,Credit Card,Zone 3,Delivered,71.37
+101518,2024-03-31,1009,Credit Card,Zone 2,Delivered,49.79
+101519,2024-06-14,360,Debit Card,Zone 1,Delivered,48.38
+101520,2024-10-03,1132,COD,Zone 2,Delivered,52.27
+101521,2024-07-17,583,UPI,Zone 2,Processing,47.79
+101522,2024-11-19,345,Debit Card,Zone 2,Delivered,84.68
+101523,2025-07-02,15,Debit Card,Zone 2,Delivered,92.48
+101524,2025-03-13,915,UPI,Zone 3,Delivered,73.51
+101525,2025-02-09,133,Credit Card,Zone 1,Delivered,59.58
+101526,2024-05-19,1133,UPI,Zone 4,Delivered,131.07
+101527,2025-08-13,1014,Debit Card,Zone 4,Delivered,113.6
+101528,2024-06-19,1168,Debit Card,Zone 4,Delivered,67.2
+101529,2025-10-22,666,Credit Card,Zone 1,Delivered,48.02
+101530,2024-01-16,396,Net Banking,Zone 1,Delivered,81.11
+101531,2025-03-18,769,Debit Card,Zone 2,Delivered,97.49
+101532,2024-11-16,226,Credit Card,Zone 4,Delivered,79.42
+101533,2024-12-05,514,Net Banking,Zone 1,Delivered,54.42
+101534,2025-07-04,721,COD,Zone 3,Delivered,97.04
+101535,2024-12-25,1136,COD,Zone 4,Delivered,137.13
+101536,2025-10-03,5,Credit Card,Zone 1,Delivered,47.33
+101537,2025-11-12,750,UPI,Zone 1,Delivered,53.69
+101538,2025-10-07,1073,UPI,Zone 1,Delivered,73.9
+101539,2025-05-20,537,UPI,Zone 2,Delivered,74.38
+101540,2025-09-09,1024,Net Banking,Zone 3,Processing,82.86
+101541,2024-02-16,271,Debit Card,Zone 4,Processing,110.91
+101542,2024-01-16,838,UPI,Zone 1,Delivered,44.18
+101543,2024-10-04,211,Credit Card,Zone 4,Delivered,134.42
+101544,2025-05-27,197,Credit Card,Zone 1,Delivered,40.65
+101545,2025-03-08,647,Credit Card,Zone 4,Delivered,99.57
+101546,2025-08-22,197,Credit Card,Zone 1,Delivered,67.61
+101547,2024-08-09,848,COD,Zone 2,Delivered,86.41
+101548,2025-04-18,366,Credit Card,Zone 5,Delivered,159.2
+101549,2024-10-08,440,Credit Card,Zone 4,Delivered,98.05
+101550,2025-11-05,344,UPI,Zone 3,Delivered,59.25
+101551,2025-05-05,136,Credit Card,Zone 3,Delivered,75.87
+101552,2024-05-09,1102,UPI,Zone 2,Delivered,89.05
+101553,2025-05-29,269,UPI,Zone 2,Delivered,56.13
+101554,2025-10-26,675,Credit Card,Zone 2,Delivered,99.49
+101555,2024-09-11,669,COD,Zone 2,Cancelled,43.98
+101556,2024-02-10,137,UPI,Zone 2,Delivered,69.15
+101557,2025-10-15,190,Debit Card,Zone 1,Processing,74.23
+101558,2024-08-05,655,Net Banking,Zone 1,Delivered,53.65
+101559,2024-08-10,423,UPI,Zone 2,Delivered,59.21
+101560,2024-10-07,867,Debit Card,Zone 3,Delivered,67.18
+101561,2024-02-25,792,UPI,Zone 1,Processing,78.47
+101562,2024-01-05,345,UPI,Zone 5,Delivered,94.55
+101563,2025-03-17,517,UPI,Zone 1,Delivered,75.77
+101564,2025-06-24,1199,UPI,Zone 4,Delivered,58.66
+101565,2025-01-16,571,Credit Card,Zone 5,Delivered,83.88
+101566,2024-01-30,1083,COD,Zone 3,Delivered,54.31
+101567,2024-07-16,681,Net Banking,Zone 3,Processing,52.72
+101568,2024-04-03,53,UPI,Zone 3,Delivered,114.41
+101569,2024-12-29,197,UPI,Zone 1,Delivered,49.38
+101570,2024-01-09,364,Credit Card,Zone 1,Delivered,80.11
+101571,2024-10-11,255,UPI,Zone 3,Delivered,104.27
+101572,2025-02-23,456,UPI,Zone 1,Delivered,43.61
+101573,2024-06-05,669,Debit Card,Zone 1,Delivered,63.55
+101574,2025-06-23,271,Net Banking,Zone 1,Delivered,43.99
+101575,2024-11-28,1,Debit Card,Zone 1,Delivered,46.18
+101576,2024-09-27,408,Debit Card,Zone 2,Processing,69.96
+101577,2024-03-11,222,UPI,Zone 2,Delivered,69.18
+101578,2024-06-22,782,UPI,Zone 2,Delivered,68.81
+101579,2024-01-10,718,Credit Card,Zone 1,Delivered,44.08
+101580,2024-05-28,909,Debit Card,Zone 2,Delivered,93.64
+101581,2025-10-31,944,COD,Zone 4,Delivered,85.19
+101582,2025-02-21,921,COD,Zone 1,Delivered,64.16
+101583,2024-07-07,751,Credit Card,Zone 5,Delivered,87.58
+101584,2025-09-13,809,UPI,Zone 2,Delivered,73.63
+101585,2025-10-11,263,UPI,Zone 4,Delivered,97.82
+101586,2025-08-12,53,COD,Zone 1,Delivered,45.8
+101587,2024-04-09,1123,Credit Card,Zone 4,Delivered,98.67
+101588,2024-12-18,908,COD,Zone 2,Delivered,89.29
+101589,2024-03-25,226,Credit Card,Zone 4,Delivered,81.69
+101590,2025-04-18,15,Credit Card,Zone 1,Delivered,71.76
+101591,2024-05-08,400,Debit Card,Zone 3,Delivered,120.4
+101592,2024-09-18,807,Debit Card,Zone 2,Delivered,69.46
+101593,2024-12-17,555,Credit Card,Zone 4,Delivered,83.07
+101594,2024-10-19,615,Credit Card,Zone 3,Delivered,63.09
+101595,2024-05-16,1152,UPI,Zone 3,Delivered,110.31
+101596,2024-06-11,55,Debit Card,Zone 3,Delivered,55.07
+101597,2025-07-29,930,COD,Zone 4,Delivered,109.32
+101598,2024-11-12,91,Credit Card,Zone 2,Delivered,98.57
+101599,2024-01-31,523,UPI,Zone 3,Delivered,107.09
+101600,2024-12-23,666,Credit Card,Zone 1,Delivered,46.32
+101601,2025-10-30,894,Net Banking,Zone 2,Delivered,70.1
+101602,2025-03-01,73,UPI,Zone 2,Delivered,102.23
+101603,2025-02-04,1003,Debit Card,Zone 2,Delivered,42.71
+101604,2024-08-20,77,COD,Zone 2,Delivered,48.97
+101605,2025-09-23,149,UPI,Zone 1,Delivered,62.08
+101606,2024-03-18,675,UPI,Zone 4,Cancelled,75.99
+101607,2025-07-01,114,UPI,Zone 1,Delivered,56.11
+101608,2025-08-25,466,COD,Zone 4,Delivered,72.7
+101609,2024-11-28,535,UPI,Zone 2,Delivered,71.68
+101610,2024-05-14,742,UPI,Zone 2,Delivered,98.39
+101611,2025-03-25,520,COD,Zone 2,Delivered,80.65
+101612,2025-02-12,299,Credit Card,Zone 3,Delivered,82.11
+101613,2025-06-10,909,Net Banking,Zone 2,Delivered,79.59
+101614,2024-08-24,305,Credit Card,Zone 2,Delivered,74.49
+101615,2024-06-01,695,COD,Zone 2,Delivered,75.67
+101616,2025-03-14,823,COD,Zone 2,Processing,78.03
+101617,2024-05-24,388,Debit Card,Zone 1,Delivered,66.96
+101618,2025-01-03,45,UPI,Zone 1,Delivered,66.7
+101619,2024-07-24,240,COD,Zone 1,Delivered,71.25
+101620,2025-10-09,621,Credit Card,Zone 4,Delivered,95.65
+101621,2025-08-15,991,Net Banking,Zone 2,Delivered,89.94
+101622,2024-04-20,336,UPI,Zone 1,Delivered,52.29
+101623,2025-03-31,9,Net Banking,Zone 2,Delivered,61.12
+101624,2024-11-04,803,Credit Card,Zone 4,Delivered,136.7
+101625,2025-06-11,77,Credit Card,Zone 2,Delivered,66.32
+101626,2024-03-25,357,Debit Card,Zone 3,Delivered,120.16
+101627,2025-09-13,749,Credit Card,Zone 3,Delivered,106.64
+101628,2024-07-11,715,UPI,Zone 3,Delivered,103.57
+101629,2025-07-28,483,UPI,Zone 4,Cancelled,138.81
+101630,2025-08-01,743,COD,Zone 3,Delivered,107.93
+101631,2025-03-29,2,Credit Card,Zone 2,Cancelled,81.54
+101632,2025-10-08,1097,Credit Card,Zone 4,Delivered,126.86
+101633,2025-02-13,759,COD,Zone 1,Processing,82.63
+101634,2024-06-14,782,Debit Card,Zone 3,Delivered,80.75
+101635,2024-10-20,991,Debit Card,Zone 4,Delivered,59.11
+101636,2025-03-25,971,UPI,Zone 2,Delivered,68.51
+101637,2024-08-18,439,Credit Card,Zone 3,Delivered,120.74
+101638,2024-07-10,986,COD,Zone 2,Delivered,62.96
+101639,2025-10-22,846,Debit Card,Zone 1,Delivered,76.17
+101640,2025-05-21,767,Debit Card,Zone 1,Delivered,55.9
+101641,2025-09-02,865,COD,Zone 2,Delivered,69.76
+101642,2024-12-31,365,COD,Zone 2,Delivered,66.32
+101643,2025-10-06,1092,Debit Card,Zone 2,Delivered,51.59
+101644,2025-08-24,865,UPI,Zone 3,Delivered,100.44
+101645,2025-03-24,953,Credit Card,Zone 3,Delivered,110.55
+101646,2024-06-17,462,COD,Zone 3,Delivered,100.08
+101647,2025-12-04,84,Debit Card,Zone 3,Delivered,57.22
+101648,2025-06-22,413,Credit Card,Zone 1,Delivered,66.05
+101649,2024-10-25,348,COD,Zone 4,Delivered,66.57
+101650,2024-11-23,894,UPI,Zone 3,Delivered,93.32
+101651,2024-03-26,1189,Net Banking,Zone 5,Processing,128.65
+101652,2024-12-01,957,Debit Card,Zone 4,Processing,135.75
+101653,2025-08-27,407,COD,Zone 3,Delivered,75.25
+101654,2025-08-30,550,COD,Zone 3,Delivered,78.09
+101655,2025-08-26,951,UPI,Zone 1,Processing,72.51
+101656,2024-01-31,228,Debit Card,Zone 2,Delivered,73.98
+101657,2024-12-02,1007,Debit Card,Zone 1,Delivered,71.65
+101658,2024-08-04,480,UPI,Zone 3,Delivered,102.5
+101659,2024-07-27,877,Net Banking,Zone 1,Delivered,78.85
+101660,2024-04-20,480,Credit Card,Zone 4,Processing,123.05
+101661,2025-02-13,240,Net Banking,Zone 4,Delivered,135.25
+101662,2024-06-21,891,UPI,Zone 4,Delivered,137.42
+101663,2024-02-04,545,UPI,Zone 5,Delivered,105.2
+101664,2025-09-22,1126,Credit Card,Zone 2,Delivered,100.52
+101665,2024-01-26,385,UPI,Zone 1,Delivered,57.47
+101666,2024-08-29,296,Credit Card,Zone 3,Delivered,82.28
+101667,2025-05-23,860,UPI,Zone 4,Delivered,66.31
+101668,2024-01-08,606,Debit Card,Zone 4,Delivered,82.92
+101669,2024-01-26,666,Debit Card,Zone 3,Processing,69.62
+101670,2024-01-31,403,UPI,Zone 3,Delivered,91.14
+101671,2025-03-22,644,COD,Zone 4,Delivered,118.66
+101672,2024-09-26,129,Debit Card,Zone 3,Delivered,56.81
+101673,2024-01-11,895,Debit Card,Zone 1,Delivered,57.14
+101674,2024-02-23,176,UPI,Zone 5,Processing,90.66
+101675,2024-06-16,544,Debit Card,Zone 3,Delivered,89.29
+101676,2024-10-06,393,Credit Card,Zone 3,Delivered,61.88
+101677,2024-07-27,658,Debit Card,Zone 5,Delivered,85.25
+101678,2024-11-15,980,UPI,Zone 3,Delivered,61.06
+101679,2025-02-23,329,COD,Zone 4,Delivered,140.89
+101680,2025-07-24,789,UPI,Zone 3,Delivered,69.14
+101681,2025-10-06,549,UPI,Zone 3,Delivered,101.38
+101682,2025-10-09,553,Debit Card,Zone 4,Delivered,98.21
+101683,2024-09-28,1187,UPI,Zone 4,Delivered,66.04
+101684,2024-05-14,707,Credit Card,Zone 4,Delivered,127.28
+101685,2025-04-16,367,COD,Zone 3,Processing,112.51
+101686,2025-03-14,372,COD,Zone 3,Delivered,78.48
+101687,2025-04-16,459,UPI,Zone 3,Delivered,55.88
+101688,2025-11-11,122,Debit Card,Zone 2,Delivered,99.55
+101689,2024-07-28,62,COD,Zone 5,Delivered,80.21
+101690,2025-08-05,858,UPI,Zone 1,Delivered,50.8
+101691,2024-02-10,963,Debit Card,Zone 2,Delivered,80.92
+101692,2024-04-28,46,Debit Card,Zone 3,Delivered,103.72
+101693,2025-11-28,1195,Credit Card,Zone 2,Delivered,81.52
+101694,2025-02-03,548,Credit Card,Zone 4,Delivered,123.6
+101695,2024-05-24,213,Debit Card,Zone 1,Cancelled,66.92
+101696,2025-03-04,170,COD,Zone 3,Delivered,113.01
+101697,2025-03-09,849,COD,Zone 1,Delivered,58.28
+101698,2024-06-17,414,UPI,Zone 1,Delivered,73.87
+101699,2025-06-16,158,COD,Zone 3,Delivered,91.71
+101700,2025-05-24,803,Debit Card,Zone 2,Delivered,96.05
+101701,2024-08-04,868,UPI,Zone 3,Delivered,110.22
+101702,2024-02-26,1182,COD,Zone 1,Delivered,46.3
+101703,2025-03-29,467,UPI,Zone 1,Delivered,44.55
+101704,2025-06-28,664,UPI,Zone 3,Delivered,62.35
+101705,2024-06-28,821,COD,Zone 1,Delivered,43.47
+101706,2024-05-15,1114,COD,Zone 4,Processing,86.2
+101707,2024-08-13,224,COD,Zone 2,Delivered,51.72
+101708,2025-06-22,485,Credit Card,Zone 4,Delivered,114.1
+101709,2024-11-17,851,Credit Card,Zone 3,Delivered,105.34
+101710,2025-07-12,269,COD,Zone 1,Delivered,66.79
+101711,2024-06-11,543,UPI,Zone 3,Delivered,97.35
+101712,2025-07-01,15,UPI,Zone 2,Delivered,48.22
+101713,2025-12-11,188,Credit Card,Zone 3,Delivered,87.46
+101714,2025-10-04,304,COD,Zone 3,Delivered,79.67
+101715,2024-06-27,724,Credit Card,Zone 2,Delivered,52.17
+101716,2024-08-07,506,Net Banking,Zone 5,Delivered,120.34
+101717,2025-09-01,542,Debit Card,Zone 2,Delivered,93.7
+101718,2025-03-08,416,UPI,Zone 4,Delivered,138.05
+101719,2024-03-05,692,UPI,Zone 5,Delivered,149.33
+101720,2025-07-04,382,Credit Card,Zone 5,Delivered,131.78
+101721,2025-04-13,577,Credit Card,Zone 3,Delivered,88.47
+101722,2024-02-12,906,Debit Card,Zone 2,Delivered,49.8
+101723,2025-04-02,599,UPI,Zone 3,Processing,99.64
+101724,2024-12-05,363,UPI,Zone 5,Delivered,147.89
+101725,2025-05-29,753,UPI,Zone 3,Delivered,60.73
+101726,2025-12-15,931,Debit Card,Zone 4,Delivered,128.95
+101727,2025-11-13,1157,Credit Card,Zone 2,Cancelled,47.59
+101728,2024-07-16,778,Debit Card,Zone 2,Delivered,49.6
+101729,2024-02-14,806,Credit Card,Zone 3,Delivered,80.81
+101730,2025-01-30,158,Debit Card,Zone 5,Delivered,155.78
+101731,2024-03-11,1187,Debit Card,Zone 1,Delivered,35.34
+101732,2024-10-03,150,Credit Card,Zone 4,Processing,80.91
+101733,2025-06-28,247,COD,Zone 4,Delivered,105.25
+101734,2024-06-05,438,COD,Zone 2,Delivered,96.37
+101735,2024-08-29,713,Net Banking,Zone 2,Delivered,50.77
+101736,2024-12-23,397,Credit Card,Zone 1,Delivered,50.05
+101737,2025-06-12,307,UPI,Zone 1,Delivered,61.0
+101738,2025-01-06,173,Credit Card,Zone 3,Delivered,82.43
+101739,2025-10-16,752,UPI,Zone 3,Delivered,50.68
+101740,2024-06-18,398,UPI,Zone 1,Cancelled,54.0
+101741,2025-10-28,736,Credit Card,Zone 5,Delivered,124.12
+101742,2024-10-31,999,Debit Card,Zone 2,Delivered,98.92
+101743,2025-11-24,818,UPI,Zone 2,Delivered,75.47
+101744,2025-09-08,861,Credit Card,Zone 3,Processing,114.81
+101745,2024-01-07,1170,UPI,Zone 4,Delivered,70.32
+101746,2024-04-10,1061,Debit Card,Zone 1,Delivered,47.97
+101747,2024-09-14,391,Credit Card,Zone 1,Delivered,54.07
+101748,2024-04-19,264,UPI,Zone 2,Delivered,67.81
+101749,2024-07-03,58,UPI,Zone 3,Delivered,106.61
+101750,2024-02-25,417,UPI,Zone 4,Delivered,60.18
+101751,2025-07-19,9,UPI,Zone 5,Delivered,111.57
+101752,2025-11-24,1006,COD,Zone 1,Delivered,35.99
+101753,2024-05-26,306,COD,Zone 4,Cancelled,73.52
+101754,2025-01-14,113,UPI,Zone 2,Delivered,80.24
+101755,2024-07-07,363,Credit Card,Zone 2,Delivered,82.74
+101756,2024-07-23,34,UPI,Zone 1,Delivered,58.86
+101757,2025-07-03,295,UPI,Zone 2,Delivered,60.24
+101758,2025-05-04,673,Credit Card,Zone 2,Cancelled,73.37
+101759,2024-10-15,320,UPI,Zone 5,Delivered,76.91
+101760,2025-05-13,504,COD,Zone 5,Cancelled,143.99
+101761,2025-01-01,437,Credit Card,Zone 1,Delivered,41.51
+101762,2025-08-12,160,COD,Zone 1,Delivered,55.52
+101763,2024-03-06,314,UPI,Zone 2,Delivered,58.21
+101764,2025-12-04,586,COD,Zone 1,Delivered,35.25
+101765,2025-07-29,938,UPI,Zone 1,Processing,46.03
+101766,2024-02-16,800,Net Banking,Zone 3,Delivered,92.49
+101767,2025-08-15,432,Net Banking,Zone 2,Delivered,66.57
+101768,2024-05-28,109,UPI,Zone 1,Delivered,36.86
+101769,2025-08-31,252,Credit Card,Zone 2,Delivered,81.54
+101770,2024-04-07,45,UPI,Zone 3,Delivered,116.54
+101771,2025-11-03,905,COD,Zone 2,Delivered,52.25
+101772,2025-08-11,965,UPI,Zone 3,Delivered,57.71
+101773,2025-03-26,137,Debit Card,Zone 1,Delivered,45.1
+101774,2024-01-11,466,COD,Zone 1,Delivered,45.75
+101775,2025-08-08,343,Credit Card,Zone 1,Processing,63.06
+101776,2025-05-21,993,UPI,Zone 2,Delivered,80.82
+101777,2024-06-10,368,Debit Card,Zone 4,Delivered,139.61
+101778,2024-02-14,107,Debit Card,Zone 1,Delivered,72.31
+101779,2025-08-06,481,UPI,Zone 2,Processing,69.89
+101780,2025-08-21,398,UPI,Zone 2,Delivered,66.74
+101781,2025-09-14,370,UPI,Zone 2,Delivered,100.73
+101782,2025-05-08,38,COD,Zone 1,Delivered,41.46
+101783,2024-01-14,180,Credit Card,Zone 2,Processing,43.15
+101784,2024-04-10,1144,Debit Card,Zone 4,Delivered,90.91
+101785,2025-04-07,716,Debit Card,Zone 1,Delivered,84.49
+101786,2025-12-26,959,UPI,Zone 3,Delivered,87.82
+101787,2025-09-19,1188,UPI,Zone 4,Processing,106.7
+101788,2024-05-21,145,UPI,Zone 4,Delivered,58.49
+101789,2024-02-10,832,COD,Zone 5,Delivered,124.16
+101790,2024-02-22,154,Net Banking,Zone 4,Delivered,65.04
+101791,2025-02-07,125,UPI,Zone 4,Delivered,120.33
+101792,2025-08-18,122,Debit Card,Zone 1,Delivered,49.75
+101793,2024-02-23,1036,UPI,Zone 1,Cancelled,40.02
+101794,2025-07-29,999,Debit Card,Zone 3,Delivered,52.96
+101795,2024-02-13,646,COD,Zone 1,Delivered,60.13
+101796,2024-10-03,153,UPI,Zone 5,Delivered,106.2
+101797,2024-03-02,88,UPI,Zone 5,Delivered,87.0
+101798,2025-06-23,755,Credit Card,Zone 3,Delivered,92.21
+101799,2025-04-04,971,Debit Card,Zone 1,Delivered,36.79
+101800,2024-08-30,924,UPI,Zone 3,Delivered,78.12
+101801,2025-04-12,981,Debit Card,Zone 1,Delivered,37.59
+101802,2025-05-28,43,COD,Zone 5,Delivered,68.29
+101803,2025-08-26,456,Credit Card,Zone 1,Delivered,80.75
+101804,2024-12-27,1012,Credit Card,Zone 3,Delivered,51.24
+101805,2024-08-01,569,Credit Card,Zone 4,Delivered,96.61
+101806,2024-05-09,1160,Credit Card,Zone 1,Delivered,44.12
+101807,2025-06-17,112,COD,Zone 4,Delivered,118.81
+101808,2024-11-29,995,UPI,Zone 2,Delivered,98.15
+101809,2025-03-03,903,Credit Card,Zone 1,Delivered,58.19
+101810,2025-06-18,382,Credit Card,Zone 3,Delivered,79.15
+101811,2024-02-22,662,Credit Card,Zone 1,Delivered,58.25
+101812,2025-01-01,1115,COD,Zone 4,Delivered,90.68
+101813,2025-12-26,508,UPI,Zone 1,Delivered,77.16
+101814,2025-11-25,358,UPI,Zone 2,Delivered,100.12
+101815,2025-01-16,156,COD,Zone 1,Delivered,74.84
+101816,2024-08-23,1029,Credit Card,Zone 3,Delivered,97.25
+101817,2025-06-29,1153,UPI,Zone 4,Delivered,74.17
+101818,2024-09-10,1179,UPI,Zone 4,Delivered,139.35
+101819,2025-07-13,583,Credit Card,Zone 1,Delivered,66.23
+101820,2025-07-30,481,Net Banking,Zone 2,Delivered,98.49
+101821,2024-06-07,279,UPI,Zone 3,Delivered,76.96
+101822,2025-04-24,621,Credit Card,Zone 1,Processing,70.97
+101823,2025-03-26,607,UPI,Zone 5,Delivered,136.3
+101824,2025-08-04,1116,COD,Zone 3,Delivered,109.75
+101825,2025-06-26,669,UPI,Zone 5,Delivered,150.19
+101826,2024-06-15,827,Debit Card,Zone 4,Delivered,105.46
+101827,2024-07-31,864,Debit Card,Zone 3,Delivered,98.09
+101828,2024-03-29,1149,COD,Zone 2,Delivered,69.22
+101829,2024-04-18,1133,Debit Card,Zone 5,Delivered,121.35
+101830,2024-10-28,229,COD,Zone 3,Delivered,77.46
+101831,2024-05-02,56,UPI,Zone 4,Delivered,135.9
+101832,2024-11-20,563,Credit Card,Zone 5,Delivered,91.52
+101833,2025-04-06,849,Debit Card,Zone 2,Delivered,75.83
+101834,2024-06-29,1077,UPI,Zone 1,Delivered,63.35
+101835,2025-05-20,732,Net Banking,Zone 1,Delivered,82.32
+101836,2025-12-21,409,Debit Card,Zone 3,Delivered,103.42
+101837,2025-12-06,1048,Credit Card,Zone 1,Delivered,58.3
+101838,2024-12-22,583,Debit Card,Zone 2,Delivered,77.79
+101839,2025-06-14,265,UPI,Zone 5,Delivered,71.82
+101840,2024-09-11,1154,COD,Zone 1,Delivered,53.15
+101841,2025-07-27,704,COD,Zone 3,Delivered,104.54
+101842,2025-11-12,306,UPI,Zone 4,Cancelled,116.1
+101843,2025-02-15,989,UPI,Zone 3,Delivered,121.79
+101844,2025-01-09,625,Net Banking,Zone 4,Delivered,119.75
+101845,2025-11-13,756,Credit Card,Zone 2,Delivered,78.0
+101846,2024-12-13,700,Credit Card,Zone 1,Delivered,49.05
+101847,2025-12-02,704,UPI,Zone 1,Delivered,43.36
+101848,2024-09-28,1112,Debit Card,Zone 2,Delivered,61.21
+101849,2024-08-13,617,COD,Zone 2,Delivered,79.96
+101850,2025-04-14,207,UPI,Zone 3,Cancelled,82.21
+101851,2025-01-01,334,UPI,Zone 3,Delivered,87.58
+101852,2024-11-30,753,COD,Zone 2,Delivered,87.24
+101853,2025-11-08,332,COD,Zone 1,Delivered,46.63
+101854,2025-01-26,1174,Debit Card,Zone 4,Delivered,131.94
+101855,2024-04-22,802,UPI,Zone 4,Delivered,135.62
+101856,2025-10-03,351,UPI,Zone 3,Processing,103.37
+101857,2024-10-14,1023,Credit Card,Zone 4,Delivered,137.9
+101858,2025-01-15,1008,COD,Zone 2,Delivered,72.9
+101859,2025-06-06,960,Credit Card,Zone 4,Delivered,134.07
+101860,2024-05-30,310,Debit Card,Zone 2,Delivered,76.93
+101861,2024-06-27,594,UPI,Zone 3,Delivered,53.76
+101862,2024-03-09,809,UPI,Zone 1,Delivered,40.92
+101863,2024-03-28,614,UPI,Zone 2,Delivered,87.29
+101864,2025-03-24,639,Credit Card,Zone 4,Delivered,80.26
+101865,2025-03-02,1040,Credit Card,Zone 1,Delivered,65.73
+101866,2024-05-15,1154,Debit Card,Zone 3,Delivered,102.12
+101867,2024-01-27,854,Debit Card,Zone 1,Cancelled,64.34
+101868,2025-04-05,271,Debit Card,Zone 1,Cancelled,84.19
+101869,2024-04-23,418,Debit Card,Zone 2,Delivered,80.25
+101870,2024-11-16,364,Credit Card,Zone 3,Delivered,91.79
+101871,2024-02-16,161,Credit Card,Zone 1,Delivered,64.15
+101872,2025-10-05,1115,UPI,Zone 1,Delivered,46.69
+101873,2024-01-24,30,UPI,Zone 1,Delivered,76.32
+101874,2025-11-13,547,Net Banking,Zone 2,Delivered,64.95
+101875,2024-03-08,336,UPI,Zone 1,Delivered,38.3
+101876,2025-11-15,827,Debit Card,Zone 1,Delivered,54.79
+101877,2024-07-21,749,COD,Zone 3,Delivered,120.89
+101878,2024-08-11,155,UPI,Zone 2,Cancelled,99.71
+101879,2024-04-16,21,COD,Zone 2,Cancelled,50.95
+101880,2024-09-15,299,Net Banking,Zone 3,Delivered,50.92
+101881,2024-06-19,302,Credit Card,Zone 1,Delivered,56.24
+101882,2025-07-02,711,UPI,Zone 2,Delivered,94.05
+101883,2025-08-28,949,Debit Card,Zone 2,Delivered,51.92
+101884,2025-08-22,255,UPI,Zone 4,Delivered,112.3
+101885,2025-01-23,619,Credit Card,Zone 1,Processing,75.02
+101886,2024-01-10,566,UPI,Zone 3,Delivered,82.82
+101887,2024-11-21,982,UPI,Zone 2,Delivered,99.56
+101888,2025-03-30,736,Credit Card,Zone 5,Delivered,108.83
+101889,2025-02-23,1128,UPI,Zone 1,Delivered,72.27
+101890,2025-09-06,42,UPI,Zone 4,Delivered,90.31
+101891,2025-10-02,584,Credit Card,Zone 3,Delivered,79.25
+101892,2024-01-25,123,Credit Card,Zone 1,Delivered,51.82
+101893,2025-11-29,846,Credit Card,Zone 4,Delivered,103.93
+101894,2025-01-29,801,COD,Zone 2,Delivered,67.23
+101895,2025-10-06,631,Credit Card,Zone 3,Delivered,61.25
+101896,2024-05-02,933,Net Banking,Zone 2,Delivered,86.36
+101897,2024-10-07,153,UPI,Zone 3,Delivered,85.07
+101898,2025-09-10,80,Net Banking,Zone 3,Delivered,88.52
+101899,2024-01-15,1129,COD,Zone 4,Delivered,134.27
+101900,2025-03-23,705,Net Banking,Zone 2,Delivered,89.06
+101901,2025-10-03,843,Credit Card,Zone 5,Delivered,105.42
+101902,2024-01-08,240,Credit Card,Zone 5,Delivered,80.39
+101903,2025-08-31,880,COD,Zone 5,Delivered,156.74
+101904,2024-04-11,847,UPI,Zone 2,Delivered,96.68
+101905,2024-05-27,729,COD,Zone 2,Delivered,44.76
+101906,2025-03-04,831,UPI,Zone 1,Delivered,83.96
+101907,2025-11-08,970,COD,Zone 2,Delivered,73.0
+101908,2025-06-24,180,COD,Zone 1,Delivered,47.51
+101909,2024-11-29,622,UPI,Zone 4,Processing,76.01
+101910,2024-02-16,463,Debit Card,Zone 1,Delivered,73.06
+101911,2024-01-10,1058,Debit Card,Zone 1,Delivered,62.7
+101912,2024-09-24,233,UPI,Zone 4,Delivered,113.25
+101913,2025-01-06,81,UPI,Zone 3,Delivered,86.47
+101914,2025-09-22,345,Debit Card,Zone 3,Delivered,117.34
+101915,2024-01-12,980,COD,Zone 1,Delivered,65.93
+101916,2024-09-06,1097,Debit Card,Zone 2,Delivered,64.28
+101917,2025-11-17,748,UPI,Zone 1,Delivered,40.0
+101918,2025-11-20,715,Debit Card,Zone 1,Delivered,51.34
+101919,2025-11-05,915,COD,Zone 2,Delivered,98.28
+101920,2025-09-29,498,COD,Zone 2,Delivered,55.42
+101921,2024-08-15,624,Debit Card,Zone 4,Cancelled,91.74
+101922,2025-10-22,929,COD,Zone 1,Processing,69.79
+101923,2024-03-22,467,UPI,Zone 5,Delivered,98.16
+101924,2025-08-01,506,Debit Card,Zone 4,Delivered,128.23
+101925,2024-08-03,985,Credit Card,Zone 1,Delivered,70.85
+101926,2024-12-05,243,UPI,Zone 1,Delivered,50.94
+101927,2025-06-13,1115,Debit Card,Zone 2,Delivered,51.62
+101928,2025-01-08,809,UPI,Zone 4,Cancelled,125.39
+101929,2024-10-05,147,UPI,Zone 5,Delivered,97.21
+101930,2024-07-12,188,Credit Card,Zone 4,Delivered,112.24
+101931,2025-03-25,235,Credit Card,Zone 2,Delivered,91.39
+101932,2024-02-13,93,COD,Zone 5,Delivered,133.61
+101933,2024-08-30,214,UPI,Zone 5,Delivered,89.94
+101934,2024-03-29,208,Net Banking,Zone 3,Delivered,101.62
+101935,2024-09-12,847,Debit Card,Zone 2,Delivered,47.22
+101936,2025-10-06,1132,UPI,Zone 1,Delivered,74.04
+101937,2024-04-06,816,COD,Zone 5,Delivered,123.8
+101938,2025-08-08,774,UPI,Zone 3,Delivered,117.95
+101939,2025-04-20,16,COD,Zone 2,Delivered,101.68
+101940,2024-06-11,998,UPI,Zone 4,Delivered,110.15
+101941,2025-11-20,528,COD,Zone 2,Delivered,62.17
+101942,2025-10-30,945,Credit Card,Zone 1,Delivered,66.6
+101943,2025-09-15,648,COD,Zone 1,Delivered,68.28
+101944,2025-11-08,1188,UPI,Zone 2,Delivered,79.95
+101945,2025-01-28,807,UPI,Zone 5,Delivered,71.9
+101946,2025-07-26,1026,COD,Zone 1,Delivered,77.19
+101947,2024-01-09,1138,COD,Zone 1,Delivered,41.68
+101948,2025-05-09,680,UPI,Zone 4,Delivered,130.27
+101949,2025-12-13,735,UPI,Zone 1,Delivered,52.06
+101950,2025-03-02,341,COD,Zone 1,Delivered,59.45
+101951,2025-07-25,1053,UPI,Zone 2,Delivered,55.87
+101952,2024-09-29,655,UPI,Zone 3,Delivered,111.98
+101953,2025-01-26,1164,COD,Zone 3,Delivered,99.69
+101954,2025-07-12,987,Credit Card,Zone 2,Delivered,61.04
+101955,2025-12-03,203,Credit Card,Zone 2,Delivered,102.71
+101956,2025-01-26,779,Credit Card,Zone 5,Delivered,100.7
+101957,2024-03-31,417,UPI,Zone 2,Delivered,79.45
+101958,2024-12-21,370,UPI,Zone 1,Delivered,69.16
+101959,2025-02-21,617,Credit Card,Zone 2,Delivered,96.54
+101960,2025-10-26,60,Debit Card,Zone 5,Delivered,66.82
+101961,2024-06-20,291,Debit Card,Zone 2,Delivered,87.79
+101962,2025-07-26,271,UPI,Zone 1,Delivered,52.7
+101963,2024-02-21,691,UPI,Zone 3,Delivered,96.53
+101964,2025-04-20,440,COD,Zone 2,Delivered,66.15
+101965,2024-03-12,941,Credit Card,Zone 4,Delivered,115.76
+101966,2025-08-21,874,COD,Zone 3,Delivered,102.89
+101967,2025-03-19,1187,UPI,Zone 1,Delivered,50.19
+101968,2024-04-24,822,UPI,Zone 5,Cancelled,74.47
+101969,2024-08-17,1171,Credit Card,Zone 1,Delivered,48.81
+101970,2024-03-09,420,COD,Zone 4,Delivered,97.58
+101971,2025-07-23,847,Credit Card,Zone 1,Delivered,66.87
+101972,2025-12-13,1129,Debit Card,Zone 2,Delivered,96.93
+101973,2025-01-30,778,Credit Card,Zone 1,Cancelled,39.82
+101974,2025-09-27,76,UPI,Zone 1,Delivered,69.69
+101975,2025-09-28,457,COD,Zone 1,Delivered,78.99
+101976,2024-07-23,767,Credit Card,Zone 2,Cancelled,70.95
+101977,2024-02-28,448,UPI,Zone 2,Delivered,88.02
+101978,2024-02-01,53,Net Banking,Zone 1,Delivered,42.14
+101979,2024-02-02,937,UPI,Zone 4,Delivered,93.07
+101980,2025-08-19,544,Debit Card,Zone 2,Delivered,81.39
+101981,2024-11-20,272,Debit Card,Zone 2,Delivered,95.38
+101982,2024-09-08,992,UPI,Zone 1,Delivered,76.34
+101983,2024-06-12,224,Net Banking,Zone 3,Delivered,93.83
+101984,2025-09-16,229,Credit Card,Zone 2,Delivered,81.6
+101985,2024-01-19,1172,Debit Card,Zone 2,Delivered,57.74
+101986,2025-03-18,664,UPI,Zone 2,Delivered,102.79
+101987,2025-05-09,594,Debit Card,Zone 5,Delivered,122.77
+101988,2024-04-27,1158,Net Banking,Zone 3,Delivered,95.43
+101989,2024-02-09,992,UPI,Zone 3,Delivered,89.8
+101990,2025-02-14,205,Net Banking,Zone 1,Delivered,84.96
+101991,2025-07-04,223,UPI,Zone 1,Delivered,47.35
+101992,2024-03-27,707,Credit Card,Zone 1,Delivered,79.88
+101993,2024-08-22,234,UPI,Zone 1,Delivered,59.06
+101994,2025-12-04,913,Credit Card,Zone 4,Delivered,78.32
+101995,2025-02-22,92,UPI,Zone 2,Cancelled,48.98
+101996,2025-02-14,287,Net Banking,Zone 5,Delivered,153.09
+101997,2024-02-01,1183,COD,Zone 1,Delivered,40.63
+101998,2025-09-07,891,COD,Zone 1,Delivered,42.95
+101999,2025-02-17,498,COD,Zone 2,Delivered,54.21
+102000,2025-05-22,286,COD,Zone 3,Delivered,106.64

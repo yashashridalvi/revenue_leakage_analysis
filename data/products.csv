@@ -1,0 +1,101 @@
+product_id,product_name,category,subcategory,brand,unit_cost,selling_price
+1,Electronics_Product_001,Electronics,Audio,Brand_04,115.7,165.94
+2,Beauty_Product_002,Beauty,Makeup,Brand_08,83.15,144.49
+3,Home_Kitchen_Product_003,Home & Kitchen,Cookware,Brand_16,107.98,132.35
+4,Sports_Product_004,Sports,Fitness,Brand_14,35.67,44.58
+5,Home_Kitchen_Product_005,Home & Kitchen,Appliances,Brand_09,100.37,133.37
+6,Home_Kitchen_Product_006,Home & Kitchen,Appliances,Brand_06,88.52,129.66
+7,Beauty_Product_007,Beauty,Skincare,Brand_02,28.91,41.62
+8,Electronics_Product_008,Electronics,Mobile,Brand_12,46.01,83.43
+9,Fashion_Product_009,Fashion,Bags,Brand_06,44.65,96.09
+10,Home_Kitchen_Product_010,Home & Kitchen,Appliances,Brand_02,109.47,152.12
+11,Home_Kitchen_Product_011,Home & Kitchen,Cookware,Brand_18,136.6,192.39
+12,Fashion_Product_012,Fashion,Accessories,Brand_18,204.71,295.86
+13,Electronics_Product_013,Electronics,Audio,Brand_12,123.41,181.41
+14,Home_Kitchen_Product_014,Home & Kitchen,Storage,Brand_05,159.1,271.47
+15,Beauty_Product_015,Beauty,Skincare,Brand_04,111.1,221.74
+16,Sports_Product_016,Sports,Apparel,Brand_04,129.68,168.61
+17,Fashion_Product_017,Fashion,Footwear,Brand_09,364.99,738.45
+18,Beauty_Product_018,Beauty,Skincare,Brand_05,55.14,72.71
+19,Electronics_Product_019,Electronics,Computing,Brand_19,190.91,279.57
+20,Home_Kitchen_Product_020,Home & Kitchen,Appliances,Brand_15,66.86,93.38
+21,Home_Kitchen_Product_021,Home & Kitchen,Appliances,Brand_14,86.86,169.02
+22,Fashion_Product_022,Fashion,Footwear,Brand_16,164.18,202.52
+23,Sports_Product_023,Sports,Outdoor,Brand_20,168.79,232.5
+24,Sports_Product_024,Sports,Fitness,Brand_08,77.14,112.18
+25,Beauty_Product_025,Beauty,Makeup,Brand_06,82.87,169.06
+26,Sports_Product_026,Sports,Apparel,Brand_15,61.44,81.64
+27,Beauty_Product_027,Beauty,Haircare,Brand_16,206.67,453.24
+28,Fashion_Product_028,Fashion,Bags,Brand_07,41.77,79.4
+29,Electronics_Product_029,Electronics,Audio,Brand_19,199.87,266.55
+30,Fashion_Product_030,Fashion,Clothing,Brand_06,27.94,38.42
+31,Beauty_Product_031,Beauty,Makeup,Brand_07,270.65,412.33
+32,Sports_Product_032,Sports,Outdoor,Brand_03,208.55,402.36
+33,Sports_Product_033,Sports,Fitness,Brand_16,139.43,239.25
+34,Beauty_Product_034,Beauty,Makeup,Brand_09,237.36,315.18
+35,Sports_Product_035,Sports,Apparel,Brand_03,169.62,253.05
+36,Home_Kitchen_Product_036,Home & Kitchen,Decor,Brand_01,55.14,96.64
+37,Beauty_Product_037,Beauty,Fragrance,Brand_11,88.95,114.26
+38,Beauty_Product_038,Beauty,Skincare,Brand_10,168.81,218.47
+39,Fashion_Product_039,Fashion,Accessories,Brand_11,75.98,109.15
+40,Home_Kitchen_Product_040,Home & Kitchen,Decor,Brand_17,14.44,24.51
+41,Electronics_Product_041,Electronics,Computing,Brand_07,57.9,114.12
+42,Electronics_Product_042,Electronics,Mobile,Brand_17,97.23,145.02
+43,Electronics_Product_043,Electronics,Audio,Brand_18,43.0,86.05
+44,Beauty_Product_044,Beauty,Fragrance,Brand_16,72.85,140.39
+45,Electronics_Product_045,Electronics,Audio,Brand_12,33.32,42.69
+46,Beauty_Product_046,Beauty,Makeup,Brand_06,37.61,78.47
+47,Sports_Product_047,Sports,Fitness,Brand_09,57.58,87.59
+48,Sports_Product_048,Sports,Apparel,Brand_03,223.06,335.88
+49,Sports_Product_049,Sports,Equipment,Brand_13,61.53,110.85
+50,Beauty_Product_050,Beauty,Makeup,Brand_03,96.16,125.55
+51,Electronics_Product_051,Electronics,Accessories,Brand_01,36.68,51.12
+52,Sports_Product_052,Sports,Equipment,Brand_13,85.08,185.05
+53,Fashion_Product_053,Fashion,Footwear,Brand_14,127.51,212.17
+54,Home_Kitchen_Product_054,Home & Kitchen,Decor,Brand_07,150.0,266.48
+55,Beauty_Product_055,Beauty,Skincare,Brand_20,126.11,199.83
+56,Electronics_Product_056,Electronics,Computing,Brand_05,142.93,221.09
+57,Fashion_Product_057,Fashion,Clothing,Brand_04,25.31,42.92
+58,Electronics_Product_058,Electronics,Computing,Brand_15,273.04,391.71
+59,Sports_Product_059,Sports,Equipment,Brand_03,81.09,133.22
+60,Sports_Product_060,Sports,Apparel,Brand_01,47.61,91.75
+61,Beauty_Product_061,Beauty,Fragrance,Brand_05,117.46,147.0
+62,Home_Kitchen_Product_062,Home & Kitchen,Decor,Brand_10,217.05,332.77
+63,Sports_Product_063,Sports,Apparel,Brand_08,73.88,110.01
+64,Beauty_Product_064,Beauty,Skincare,Brand_20,168.44,212.48
+65,Electronics_Product_065,Electronics,Audio,Brand_07,105.42,140.82
+66,Home_Kitchen_Product_066,Home & Kitchen,Cookware,Brand_17,109.84,172.83
+67,Electronics_Product_067,Electronics,Computing,Brand_03,67.36,85.48
+68,Home_Kitchen_Product_068,Home & Kitchen,Decor,Brand_13,140.15,259.78
+69,Electronics_Product_069,Electronics,Mobile,Brand_04,60.51,80.08
+70,Electronics_Product_070,Electronics,Computing,Brand_19,64.62,88.2
+71,Sports_Product_071,Sports,Apparel,Brand_12,41.1,63.11
+72,Home_Kitchen_Product_072,Home & Kitchen,Cookware,Brand_07,170.23,208.5
+73,Home_Kitchen_Product_073,Home & Kitchen,Cookware,Brand_12,49.57,79.67
+74,Home_Kitchen_Product_074,Home & Kitchen,Appliances,Brand_10,70.0,88.75
+75,Beauty_Product_075,Beauty,Makeup,Brand_06,177.55,225.16
+76,Electronics_Product_076,Electronics,Computing,Brand_10,102.28,128.89
+77,Fashion_Product_077,Fashion,Bags,Brand_14,402.16,595.86
+78,Fashion_Product_078,Fashion,Clothing,Brand_16,288.25,421.55
+79,Fashion_Product_079,Fashion,Clothing,Brand_15,103.11,186.2
+80,Home_Kitchen_Product_080,Home & Kitchen,Storage,Brand_11,168.74,249.68
+81,Electronics_Product_081,Electronics,Mobile,Brand_08,265.15,432.61
+82,Sports_Product_082,Sports,Equipment,Brand_03,95.04,162.93
+83,Fashion_Product_083,Fashion,Bags,Brand_10,98.94,187.91
+84,Electronics_Product_084,Electronics,Mobile,Brand_07,117.32,196.07
+85,Beauty_Product_085,Beauty,Makeup,Brand_20,92.02,194.37
+86,Beauty_Product_086,Beauty,Haircare,Brand_07,113.76,139.45
+87,Electronics_Product_087,Electronics,Computing,Brand_03,128.78,254.81
+88,Beauty_Product_088,Beauty,Haircare,Brand_12,203.01,265.9
+89,Home_Kitchen_Product_089,Home & Kitchen,Storage,Brand_11,65.01,88.25
+90,Fashion_Product_090,Fashion,Footwear,Brand_14,95.85,142.0
+91,Sports_Product_091,Sports,Apparel,Brand_05,60.89,81.11
+92,Sports_Product_092,Sports,Apparel,Brand_16,171.92,234.96
+93,Fashion_Product_093,Fashion,Bags,Brand_13,88.91,193.05
+94,Electronics_Product_094,Electronics,Audio,Brand_15,40.96,83.63
+95,Fashion_Product_095,Fashion,Accessories,Brand_12,132.52,170.98
+96,Beauty_Product_096,Beauty,Makeup,Brand_14,96.74,158.09
+97,Sports_Product_097,Sports,Equipment,Brand_19,330.14,457.99
+98,Beauty_Product_098,Beauty,Skincare,Brand_19,79.34,122.83
+99,Sports_Product_099,Sports,Apparel,Brand_18,73.36,109.12
+100,Home_Kitchen_Product_100,Home & Kitchen,Storage,Brand_12,75.13,115.55
